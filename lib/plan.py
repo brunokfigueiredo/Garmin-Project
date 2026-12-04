@@ -166,6 +166,12 @@ def evaluate(cw, acts, laps_by_act):
     return ev
 
 
+def is_bike(a):
+    """Bike (rua, rolo ou virtual) conta à parte: minutos aeróbios, não km de corrida."""
+    sp = (a.get("sport") or "").lower()
+    return any(k in sp for k in ("cycling", "biking", "ride", "bike"))
+
+
 # ---------- montagem ----------
 def build(raw, U, to, stored_planned):
     macro = json.load(open(MACRO))
@@ -194,10 +200,14 @@ def build(raw, U, to, stored_planned):
     # semanas reais
     weeks_act = {}
     for a in U.get("activities", []):
-        if not a.get("is_run"): continue
+        bike = is_bike(a)
+        if not a.get("is_run") and not bike: continue
         D = date.fromisoformat(a["date"]); m = (D - timedelta(D.weekday())).isoformat()
         if m < (date.fromisoformat(first_day) - timedelta(56)).isoformat(): continue
-        x = weeks_act.setdefault(m, {"km": 0.0, "runs": 0, "long_km": 0.0})
+        x = weeks_act.setdefault(m, {"km": 0.0, "runs": 0, "long_km": 0.0, "bike_n": 0, "bike_min": 0})
+        if bike:
+            x["bike_n"] += 1; x["bike_min"] += round((a.get("moving_s") or a.get("duration_s") or 0) / 60)
+            continue
         km = (a["distance_m"] or 0) / 1000; x["km"] = round(x["km"] + km, 1); x["runs"] += 1; x["long_km"] = round(max(x["long_km"], km), 1)
 
     # semanas do plano: assessoria quando houver treino publicado
@@ -227,6 +237,9 @@ def build(raw, U, to, stored_planned):
                "horizon_end": macro["coach"]["horizon_end"]}
     wk = next((w for w in macro["weeks"] if w["start"] <= to <= w["end"]), None)
     if wk:
-        summary["week"] = {"n": wk["n"], "planned_km": wk["km"], "source": wk["source"], "done_km": weeks_act.get(wk["start"], {}).get("km", 0)}
+        aw = weeks_act.get(wk["start"], {})
+        summary["week"] = {"n": wk["n"], "planned_km": wk["km"], "source": wk["source"], "done_km": aw.get("km", 0)}
+        if wk.get("bike"):
+            summary["week"]["bike"] = {"planned": wk["bike"], "done_n": aw.get("bike_n", 0), "done_min": aw.get("bike_min", 0)}
     stored = {d: planned[d] for d in planned}
     return macro, summary, stored

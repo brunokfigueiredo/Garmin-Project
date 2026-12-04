@@ -1,5 +1,5 @@
 {
- "version": "2.0",
+ "version": "3.0",
  "created": "2026-11-02",
  "weeks": [
   {
@@ -19,8 +19,7 @@
    "mid_long_km": "12–14",
    "long_share_pct": 31,
    "source": "assessoria",
-   "coach_sessions": 5,
-   "track": "A"
+   "coach_sessions": 5
   },
   {
    "n": 2,
@@ -39,8 +38,7 @@
    "mid_long_km": "12–14",
    "long_share_pct": 33,
    "source": "assessoria",
-   "coach_sessions": 5,
-   "track": "A"
+   "coach_sessions": 5
   },
   {
    "n": 3,
@@ -58,8 +56,7 @@
    "doubles": false,
    "mid_long_km": "12–14",
    "long_share_pct": 33,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 4,
@@ -77,8 +74,7 @@
    "doubles": false,
    "mid_long_km": "14–16",
    "long_share_pct": 36,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 5,
@@ -96,8 +92,7 @@
    "doubles": false,
    "mid_long_km": "10–12",
    "long_share_pct": null,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 6,
@@ -116,7 +111,12 @@
    "mid_long_km": "10–12",
    "long_share_pct": 33,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 2,
+    "min": "45–60'",
+    "hr": "115–128 bpm",
+    "note": "Recuperação do 22K: bike no lugar de parte das rodagens, bem leve."
+   }
   },
   {
    "n": 7,
@@ -135,7 +135,12 @@
    "mid_long_km": "12–14",
    "long_share_pct": 32,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 2,
+    "min": "60'",
+    "hr": "115–128 bpm",
+    "note": "Uma no dia seguinte à qualidade, outra no dia mais leve."
+   }
   },
   {
    "n": 8,
@@ -154,7 +159,12 @@
    "mid_long_km": "14",
    "long_share_pct": 32,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 2,
+    "min": "60'",
+    "hr": "115–128 bpm",
+    "note": ""
+   }
   },
   {
    "n": 9,
@@ -173,7 +183,12 @@
    "mid_long_km": "12–14",
    "long_share_pct": 31,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 2,
+    "min": "45'",
+    "hr": "115–128 bpm",
+    "note": "Semana de alívio: bike curta."
+   }
   },
   {
    "n": 10,
@@ -186,13 +201,18 @@
    "race": null,
    "q1": "Ter: 6×800 m a I r 2'30",
    "q2": "Sex: 4×8' a limiar r 2'",
-   "note": "Longo leve com os últimos 4 km a 3:59 (primeiro contato com o pace-alvo).",
+   "note": "Longo leve com os últimos 4 km a 3:55 (primeiro contato com o pace-alvo).",
    "inc_vs_last_full_pct": 6,
    "doubles": false,
    "mid_long_km": "14",
    "long_share_pct": 33,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 2,
+    "min": "60–75'",
+    "hr": "115–128 bpm",
+    "note": ""
+   }
   },
   {
    "n": 11,
@@ -205,13 +225,18 @@
    "race": null,
    "q1": "Ter: subidas 10×60\"",
    "q2": "Sex: 2×15' a limiar r 3'",
-   "note": "Longo progressivo: últimos 6 km a 4:05→3:59.",
+   "note": "Longo progressivo: últimos 6 km a 4:00→3:55.",
    "inc_vs_last_full_pct": 9,
    "doubles": false,
    "mid_long_km": "14–16",
    "long_share_pct": 33,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 2,
+    "min": "60–75'",
+    "hr": "115–128 bpm",
+    "note": ""
+   }
   },
   {
    "n": 12,
@@ -221,16 +246,21 @@
    "km": 64,
    "long_km": 21.1,
    "deload": false,
-   "race": "Meia Internacional de SP · Dom 24/01 · alvo ≤ 1:24:00 (3:59/km, VDOT 55)",
+   "race": "Meia Internacional de SP · Dom 24/01 · alvo ≤ 1:23:30 (3:57/km, VDOT 55,6)",
    "q1": "Ter: 5×1 km a limiar r 1'",
    "q2": "Sex: 6 km leve + 4 acelerações",
-   "note": "Prova de controle (16 sem antes). Abaixo de 1:22:30 (VDOT 56,4) = adiantado; acima de 1:25 = rever o alvo de 2:48.",
+   "note": "Prova de controle (16 sem antes). Abaixo de 1:22:00 (VDOT 56,8) = adiantado; acima de 1:24:30 = rever o alvo (2:48).",
    "inc_vs_last_full_pct": -11,
    "doubles": false,
    "mid_long_km": "12–14",
    "long_share_pct": null,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 1,
+    "min": "45'",
+    "hr": "115–128 bpm",
+    "note": "Só uma, até quinta: nada de bike nos 2 dias antes da meia."
+   }
   },
   {
    "n": 13,
@@ -249,7 +279,12 @@
    "mid_long_km": "12–14",
    "long_share_pct": 32,
    "source": "projeção",
-   "track": "A"
+   "bike": {
+    "sessions": 2,
+    "min": "60'",
+    "hr": "115–128 bpm",
+    "note": "Pós-meia: bike ajuda a recuperar sem impacto."
+   }
   },
   {
    "n": 14,
@@ -261,14 +296,13 @@
    "deload": false,
    "race": null,
    "q1": "Ter: 6×1000 m a I r 2'",
-   "q2": "Sex: 10 km a 3:59 (pace-alvo)",
+   "q2": "Sex: 10 km a 3:55 (pace-alvo)",
    "note": "Longo 26 km leve (FC ≤ 140).",
    "inc_vs_last_full_pct": 3,
    "doubles": false,
    "mid_long_km": "14–16",
    "long_share_pct": 35,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 15,
@@ -280,14 +314,13 @@
    "deload": false,
    "race": null,
    "q1": "Ter: 3×3 km a limiar r 2'",
-   "q2": "Sex: 12 km a 3:59",
-   "note": "Carnaval (09/02). Longo 28 km com os últimos 8 a 4:05→3:59.",
+   "q2": "Sex: 12 km a 3:55",
+   "note": "Carnaval (09/02). Longo 28 km com os últimos 8 a 4:00→3:55.",
    "inc_vs_last_full_pct": 8,
    "doubles": false,
    "mid_long_km": "14–16",
    "long_share_pct": 35,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 16,
@@ -300,13 +333,12 @@
    "race": null,
    "q1": "Ter: 5×2 km a limiar r 1'",
    "q2": "Qua: médio-longo 16 km",
-   "note": "Longo 30 km com 2×7 km a 3:59 r 1 km leve.",
+   "note": "Longo 30 km com 2×7 km a 3:55 r 1 km leve.",
    "inc_vs_last_full_pct": 6,
    "doubles": false,
    "mid_long_km": "16",
    "long_share_pct": 35,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 17,
@@ -318,14 +350,13 @@
    "deload": true,
    "race": null,
    "q1": "Ter: fartlek 8×2'/1'",
-   "q2": "Sex: 8 km a 3:59",
+   "q2": "Sex: 8 km a 3:55",
    "note": "Alívio.",
    "inc_vs_last_full_pct": -20,
    "doubles": false,
    "mid_long_km": "14",
    "long_share_pct": 32,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 18,
@@ -338,13 +369,12 @@
    "race": null,
    "q1": "Ter: 6×1 km a I r 2'",
    "q2": "Sex: 3×4 km a limiar r 2'",
-   "note": "Longo 30 km com 16 km a 3:59.",
+   "note": "Longo 30 km com 16 km a 3:55.",
    "inc_vs_last_full_pct": 4,
    "doubles": false,
    "mid_long_km": "16",
    "long_share_pct": 34,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 19,
@@ -362,8 +392,7 @@
    "doubles": false,
    "mid_long_km": "16",
    "long_share_pct": 35,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 20,
@@ -375,14 +404,13 @@
    "deload": false,
    "race": null,
    "q1": "Ter: 8×1 km entre limiar e I r 1'",
-   "q2": "Sex: 14 km a 3:59",
-   "note": "Longo 32 km com 20 km a 3:59.",
+   "q2": "Sex: 14 km a 3:55",
+   "note": "Longo 32 km com 20 km a 3:55.",
    "inc_vs_last_full_pct": 3,
    "doubles": false,
    "mid_long_km": "16",
    "long_share_pct": 34,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 21,
@@ -394,14 +422,13 @@
    "deload": true,
    "race": null,
    "q1": "Ter: fartlek 8×2'/1'",
-   "q2": "Sex: 10 km a 3:59",
+   "q2": "Sex: 10 km a 3:55",
    "note": "Alívio antes do pico.",
    "inc_vs_last_full_pct": -20,
    "doubles": false,
    "mid_long_km": "14",
    "long_share_pct": 32,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 22,
@@ -412,15 +439,14 @@
    "long_km": 30,
    "deload": false,
    "race": null,
-   "q1": "Ter: 5×2 km a 3:47–3:52 r 90\"",
-   "q2": "Sex: 12 km a 3:59",
-   "note": "Longo 30 km com 2×10 km a 3:59 r 1 km leve.",
+   "q1": "Ter: 5×2 km a 3:44–3:48 r 90\"",
+   "q2": "Sex: 12 km a 3:55",
+   "note": "Longo 30 km com 2×10 km a 3:55 r 1 km leve.",
    "inc_vs_last_full_pct": -5,
    "doubles": false,
    "mid_long_km": "16",
    "long_share_pct": 33,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 23,
@@ -432,14 +458,13 @@
    "deload": false,
    "race": null,
    "q1": "Ter: 6×1 km a I r 2'",
-   "q2": "Sex: 3×5 km a 3:59 r 1 km",
-   "note": "Longo 32 km com 18 km a 3:59.",
+   "q2": "Sex: 3×5 km a 3:55 r 1 km",
+   "note": "Longo 32 km com 18 km a 3:55.",
    "inc_vs_last_full_pct": 6,
    "doubles": false,
    "mid_long_km": "16",
    "long_share_pct": 34,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 24,
@@ -451,14 +476,13 @@
    "deload": false,
    "race": null,
    "q1": "Ter: 3×4 km a limiar r 2'",
-   "q2": "Sex: 16 km a 3:59",
+   "q2": "Sex: 16 km a 3:55",
    "note": "Semana de maior volume. Longo 28 km leve (FC ≤ 135), sem pace.",
    "inc_vs_last_full_pct": 3,
    "doubles": false,
    "mid_long_km": "16–18",
    "long_share_pct": 29,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 25,
@@ -471,13 +495,12 @@
    "race": null,
    "q1": "Ter: 6×1 km a I r 2'",
    "q2": "Qua: médio-longo 14 km",
-   "note": "Dom 25/04: ensaio geral — 34 km com 22 km a 3:59, gel e tênis de prova. Último longo grande (3 semanas antes).",
+   "note": "Dom 25/04: ensaio geral — 34 km com 22 km a 3:55, gel e tênis de prova. Último longo grande (3 semanas antes).",
    "inc_vs_last_full_pct": -6,
    "doubles": false,
    "mid_long_km": "14",
    "long_share_pct": 37,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 26,
@@ -488,15 +511,14 @@
    "long_km": 26,
    "deload": false,
    "race": null,
-   "q1": "Ter: 4×3 km a 3:59 r 1'",
+   "q1": "Ter: 4×3 km a 3:55 r 1'",
    "q2": "Sex: 8×400 m rápidos",
-   "note": "−15% de volume. Longo 26 km com 12 a 3:59.",
+   "note": "−15% de volume. Longo 26 km com 12 a 3:55.",
    "inc_vs_last_full_pct": -13,
    "doubles": false,
    "mid_long_km": "14",
    "long_share_pct": 32,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 27,
@@ -507,15 +529,14 @@
    "long_km": 20,
    "deload": false,
    "race": null,
-   "q1": "Ter: 3×3 km a 3:59 r 1'",
+   "q1": "Ter: 3×3 km a 3:55 r 1'",
    "q2": "Sex: 5×1 km a limiar",
-   "note": "−30% de volume. Longo 20 km com 8 a 3:59.",
+   "note": "−30% de volume. Longo 20 km com 8 a 3:55.",
    "inc_vs_last_full_pct": -19,
    "doubles": false,
    "mid_long_km": "12–14",
    "long_share_pct": 31,
-   "source": "projeção",
-   "track": "A"
+   "source": "projeção"
   },
   {
    "n": 28,
@@ -525,377 +546,15 @@
    "km": 45,
    "long_km": 42.2,
    "deload": false,
-   "race": "ASICS Golden Run (maratona) · Dom 16/05 · alvo 2:48:00 (3:59/km, VDOT 58) · BQ",
-   "q1": "Ter: 3×2 km a 3:59 r 2'",
+   "race": "ASICS Golden Run (maratona) · Dom 16/05 · alvo 2:45:00 (3:55/km, VDOT 59,3) · BQ",
+   "q1": "Ter: 3×2 km a 3:55 r 2'",
    "q2": "Qui: 8 km + educativos",
-   "note": "Semana da prova. Saída a 4:00–4:02 nos primeiros 5 km; 3:58–3:59 até o 30; o que sobrar no fim.",
+   "note": "Semana da prova. Saída a 3:57–3:58 nos primeiros 5 km; 3:54–3:55 até o 30; o que sobrar no fim.",
    "inc_vs_last_full_pct": -31,
    "doubles": false,
    "mid_long_km": "10–12",
    "long_share_pct": null,
-   "source": "projeção",
-   "track": "A"
-  },
-  {
-   "n": 29,
-   "start": "2027-05-17",
-   "end": "2027-05-23",
-   "phase": "brec",
-   "km": 30,
-   "long_km": 12,
-   "deload": true,
-   "race": null,
-   "q1": "Só leve, sem relógio, a partir de quinta",
-   "q2": "—",
-   "note": "Plano B (Berlim). Recuperação da maratona: 4–5 dias sem correr ou só trote.",
-   "inc_vs_last_full_pct": -54,
-   "doubles": false,
-   "mid_long_km": "—",
-   "long_share_pct": 40,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 30,
-   "start": "2027-05-24",
-   "end": "2027-05-30",
-   "phase": "brec",
-   "km": 45,
-   "long_km": 14,
-   "deload": true,
-   "race": null,
-   "q1": "Ter: leve + 6 acelerações",
-   "q2": "Sáb: educativos",
-   "note": "Plano B. Recuperação.",
-   "inc_vs_last_full_pct": -31,
-   "doubles": false,
-   "mid_long_km": "10",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 31,
-   "start": "2027-05-31",
-   "end": "2027-06-06",
-   "phase": "bbuild",
-   "km": 60,
-   "long_km": 18,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: subidas 8×60\"",
-   "q2": "Sex: 3×10' a limiar",
-   "note": "Plano B.",
-   "inc_vs_last_full_pct": -8,
-   "doubles": false,
-   "mid_long_km": "12–14",
-   "long_share_pct": 30,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 32,
-   "start": "2027-06-07",
-   "end": "2027-06-13",
-   "phase": "bbuild",
-   "km": 68,
-   "long_km": 22,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 6×800 m a I",
-   "q2": "Sex: 2×15' a limiar",
-   "note": "Plano B.",
-   "inc_vs_last_full_pct": 13,
-   "doubles": false,
-   "mid_long_km": "14",
-   "long_share_pct": 32,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 33,
-   "start": "2027-06-14",
-   "end": "2027-06-20",
-   "phase": "bbuild",
-   "km": 78,
-   "long_km": 24,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 5×1 km a I",
-   "q2": "Sex: 4×2 km a limiar",
-   "note": "Plano B.",
-   "inc_vs_last_full_pct": 15,
-   "doubles": false,
-   "mid_long_km": "14–16",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 34,
-   "start": "2027-06-21",
-   "end": "2027-06-27",
-   "phase": "bbuild",
-   "km": 64,
-   "long_km": 20,
-   "deload": true,
-   "race": null,
-   "q1": "Ter: fartlek",
-   "q2": "Sáb: educativos",
-   "note": "Plano B. Alívio.",
-   "inc_vs_last_full_pct": -18,
-   "doubles": false,
-   "mid_long_km": "14",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 35,
-   "start": "2027-06-28",
-   "end": "2027-07-04",
-   "phase": "bbuild",
-   "km": 85,
-   "long_km": 26,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 3×3 km a limiar",
-   "q2": "Sex: 12 km no pace de maratona",
-   "note": "Plano B.",
-   "inc_vs_last_full_pct": 9,
-   "doubles": false,
-   "mid_long_km": "16",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 36,
-   "start": "2027-07-05",
-   "end": "2027-07-11",
-   "phase": "bbuild",
-   "km": 92,
-   "long_km": 28,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 6×1 km a I",
-   "q2": "Sex: 14 km no pace de maratona",
-   "note": "Plano B.",
-   "inc_vs_last_full_pct": 8,
-   "doubles": false,
-   "mid_long_km": "16",
-   "long_share_pct": 30,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 37,
-   "start": "2027-07-12",
-   "end": "2027-07-18",
-   "phase": "bbuild",
-   "km": 98,
-   "long_km": 30,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 2×20' a limiar",
-   "q2": "Sex: 3×5 km no pace r 1 km",
-   "note": "Plano B. Longo progressivo.",
-   "inc_vs_last_full_pct": 7,
-   "doubles": false,
-   "mid_long_km": "16–18",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 38,
-   "start": "2027-07-19",
-   "end": "2027-07-25",
-   "phase": "bspec",
-   "km": 78,
-   "long_km": 24,
-   "deload": true,
-   "race": null,
-   "q1": "Ter: fartlek",
-   "q2": "Sáb: educativos",
-   "note": "Plano B. Alívio.",
-   "inc_vs_last_full_pct": -20,
-   "doubles": false,
-   "mid_long_km": "14",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 39,
-   "start": "2027-07-26",
-   "end": "2027-08-01",
-   "phase": "bspec",
-   "km": 102,
-   "long_km": 32,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 5×2 km a limiar",
-   "q2": "Sex: 12 km no pace",
-   "note": "Plano B. Dobras liberadas (≥100 km). Longo 32 km com FC ≤ 133 até o km 25.",
-   "inc_vs_last_full_pct": 4,
-   "doubles": true,
-   "mid_long_km": "18",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 40,
-   "start": "2027-08-02",
-   "end": "2027-08-08",
-   "phase": "bspec",
-   "km": 106,
-   "long_km": 30,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 8×1 km entre limiar e I",
-   "q2": "Sex: 2×10 km no pace r 2 km",
-   "note": "Plano B.",
-   "inc_vs_last_full_pct": 4,
-   "doubles": true,
-   "mid_long_km": "18",
-   "long_share_pct": 28,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 41,
-   "start": "2027-08-09",
-   "end": "2027-08-15",
-   "phase": "bspec",
-   "km": 110,
-   "long_km": 34,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 3×5 km a 3:50 r 2'",
-   "q2": "Sex: leve",
-   "note": "Plano B. Pico. Longo 34 km com 20 km no pace.",
-   "inc_vs_last_full_pct": 4,
-   "doubles": true,
-   "mid_long_km": "18",
-   "long_share_pct": 31,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 42,
-   "start": "2027-08-16",
-   "end": "2027-08-22",
-   "phase": "bspec",
-   "km": 88,
-   "long_km": 21.1,
-   "deload": true,
-   "race": "Meia de controle · Dom 22/08 · alvo ≤ 1:19:15 (VDOT 59)",
-   "q1": "Ter: 4×1 km a 3:47",
-   "q2": "Dom: meia de controle",
-   "note": "Plano B. Alívio com prova.",
-   "inc_vs_last_full_pct": -20,
-   "doubles": false,
-   "mid_long_km": "14–16",
-   "long_share_pct": null,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 43,
-   "start": "2027-08-23",
-   "end": "2027-08-29",
-   "phase": "bspec",
-   "km": 108,
-   "long_km": 35,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 6×1 km a I",
-   "q2": "Sex: 16 km no pace",
-   "note": "Plano B. Longo 35 km com 3×8 km no pace.",
-   "inc_vs_last_full_pct": -2,
-   "doubles": true,
-   "mid_long_km": "18",
-   "long_share_pct": 32,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 44,
-   "start": "2027-08-30",
-   "end": "2027-09-05",
-   "phase": "bspec",
-   "km": 110,
-   "long_km": 32,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 3×4 km a limiar",
-   "q2": "Sex: leve",
-   "note": "Plano B. Último específico: 32 km com 22 km no pace.",
-   "inc_vs_last_full_pct": 2,
-   "doubles": true,
-   "mid_long_km": "18",
-   "long_share_pct": 29,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 45,
-   "start": "2027-09-06",
-   "end": "2027-09-12",
-   "phase": "btaper",
-   "km": 95,
-   "long_km": 26,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 4×3 km no pace",
-   "q2": "Sex: 8×400 m rápidos",
-   "note": "Plano B. −15%.",
-   "inc_vs_last_full_pct": -14,
-   "doubles": false,
-   "mid_long_km": "14–16",
-   "long_share_pct": 27,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 46,
-   "start": "2027-09-13",
-   "end": "2027-09-19",
-   "phase": "btaper",
-   "km": 75,
-   "long_km": 20,
-   "deload": false,
-   "race": null,
-   "q1": "Ter: 3×3 km no pace",
-   "q2": "Sex: 5×1 km a limiar",
-   "note": "Plano B. −30%.",
-   "inc_vs_last_full_pct": -21,
-   "doubles": false,
-   "mid_long_km": "14–16",
-   "long_share_pct": 27,
-   "source": "projeção",
-   "track": "B"
-  },
-  {
-   "n": 47,
-   "start": "2027-09-20",
-   "end": "2027-09-26",
-   "phase": "btaper",
-   "km": 52,
-   "long_km": 42.2,
-   "deload": false,
-   "race": "Maratona de Berlim (Plano B) · Dom 26/09 · alvo 2:45 (3:55/km)",
-   "q1": "Ter: 3×2 km no pace",
-   "q2": "Qui: 8 km + educativos",
-   "note": "Plano B — depende do sorteio (03/12/2026) e de como sair da Golden Run.",
-   "inc_vs_last_full_pct": -31,
-   "doubles": false,
-   "mid_long_km": "12–14",
-   "long_share_pct": null,
-   "source": "projeção",
-   "track": "B"
+   "source": "projeção"
   }
  ],
  "reference": {
@@ -1156,24 +815,19 @@
    "flag": "ok"
   }
  ],
- "updated": "2026-11-12",
+ "updated": "2026-12-03",
  "target": {
   "race_id": "mar",
   "name": "ASICS Golden Run (maratona)",
   "date": "2027-05-16",
-  "target_s": 10080,
-  "goal_mp_s_per_km": 239,
+  "target_s": 9900,
+  "goal_mp_s_per_km": 235,
   "bq": {
    "standard_18_34": "2:55:00",
    "standard_35_39": "3:00:00",
    "window_2028": "2026-09-19 → set/2027",
-   "note": "Corte de 2027 foi 5:17 abaixo do padrão; 2:48 dá folga nas duas faixas. O percurso precisa ser certificado."
+   "note": "2:45 fica 10' abaixo do índice da faixa 18–34 (2:55) e 15' abaixo do de 35–39 (3:00): folga larga para o corte. O percurso precisa ser certificado."
   }
- },
- "plan_b": {
-  "race_id": "berlin",
-  "from_week": 29,
-  "condition": "Sorteio de Berlim (03/12/2026) + recuperação da Golden Run"
  },
  "phases": [
   {
@@ -1184,7 +838,6 @@
    "focus": "Ritmo de prova 4:05 e limiar; volume voltando ao de setembro (~50 km).",
    "intensity_days": 2,
    "name": "Preparação 22K",
-   "track": "A",
    "paces": {
     "vdot": 52,
     "E": [
@@ -1203,10 +856,9 @@
    "from": "2026-12-07",
    "to": "2026-12-13",
    "vdot": 53,
-   "focus": "Só leve + força; recalibrar paces pelo 22K.",
+   "focus": "Só leve + força + bike 2× (45–60' leves); recalibrar paces pelo 22K.",
    "intensity_days": 0,
    "name": "Recuperação 22K",
-   "track": "A",
    "paces": {
     "vdot": 53,
     "E": [
@@ -1225,10 +877,9 @@
    "from": "2026-12-14",
    "to": "2027-01-03",
    "vdot": 53.5,
-   "focus": "Base aeróbia (80% abaixo de LV1), subidas e limiar. Volume 56→62 km.",
+   "focus": "Base aeróbia (80% abaixo de LV1), subidas e limiar. Corrida 56→62 km + bike 2×/sem (60') para somar aeróbio sem impacto.",
    "intensity_days": 2,
    "name": "Base aeróbia",
-   "track": "A",
    "paces": {
     "vdot": 53.5,
     "E": [
@@ -1246,101 +897,54 @@
    "id": "mbase",
    "from": "2027-01-04",
    "to": "2027-01-31",
-   "vdot": 55,
-   "focus": "Início do bloco de 20 semanas (28/12). Limiar, longos até 24 km, primeiros km no pace-alvo (3:59). Meia Internacional de SP em 24/01 como controle.",
+   "vdot": 55.5,
+   "focus": "Início do bloco de 20 semanas (28/12). Limiar, longos até 24 km, primeiros km no pace-alvo (3:55). Bike 2×/sem até o fim de janeiro. Meia Internacional de SP em 24/01 como controle.",
    "intensity_days": 2,
    "name": "Maratona: base",
-   "track": "A",
    "paces": {
-    "vdot": 55,
+    "vdot": 55.5,
     "E": [
-     271,
-     302
+     270,
+     300
     ],
-    "M": 250,
-    "HM": 240,
-    "T": 236,
-    "I": 218,
-    "R": 204
+    "M": 248,
+    "HM": 238,
+    "T": 235,
+    "I": 216,
+    "R": 203
    }
   },
   {
    "id": "mbuild",
    "from": "2027-02-01",
    "to": "2027-02-28",
-   "vdot": 56.3,
-   "focus": "Volume 74→85 km; longos de 26–30 km; blocos de 10–14 km a 3:59.",
+   "vdot": 56.9,
+   "focus": "Volume 74→85 km; longos de 26–30 km; blocos de 10–14 km a 3:55.",
    "intensity_days": 2,
    "name": "Maratona: construção",
-   "track": "A",
    "paces": {
-    "vdot": 56.3,
+    "vdot": 56.9,
     "E": [
-     266,
-     296
+     264,
+     294
     ],
-    "M": 245,
-    "HM": 235,
-    "T": 232,
-    "I": 214,
-    "R": 201
+    "M": 243,
+    "HM": 233,
+    "T": 230,
+    "I": 211,
+    "R": 198
    }
   },
   {
    "id": "mspec",
    "from": "2027-03-01",
    "to": "2027-03-28",
-   "vdot": 57.2,
-   "focus": "Volume 88–95 km; longos de 30–32 km com 16–20 km a 3:59; alívio em 22/03.",
+   "vdot": 58.0,
+   "focus": "Volume 88–95 km; longos de 30–32 km com 16–20 km a 3:55; alívio em 22/03.",
    "intensity_days": 2,
    "name": "Maratona: específico",
-   "track": "A",
    "paces": {
-    "vdot": 57.2,
-    "E": [
-     263,
-     293
-    ],
-    "M": 242,
-    "HM": 232,
-    "T": 229,
-    "I": 211,
-    "R": 198
-   }
-  },
-  {
-   "id": "mpeak",
-   "from": "2027-03-29",
-   "to": "2027-04-25",
-   "vdot": 57.8,
-   "focus": "Quatro semanas de pico (90–98 km): longos de 30–34 km com até 22 km a 3:59; ensaio geral em 25/04.",
-   "intensity_days": 2,
-   "name": "Maratona: pico",
-   "track": "A",
-   "paces": {
-    "vdot": 57.8,
-    "E": [
-     261,
-     290
-    ],
-    "M": 240,
-    "HM": 230,
-    "T": 227,
-    "I": 209,
-    "R": 196
-   }
-  },
-  {
-   "id": "taperm",
-   "from": "2027-04-26",
-   "to": "2027-05-16",
-   "vdot": 58.1,
-   "focus": "Polimento de 3 semanas: −15%, −30%, semana da prova; intensidade mantida no pace-alvo.",
-   "intensity_days": 2,
-   "name": "Polimento Golden Run",
-   "track": "A",
-   "paces": {
-    "vdot": 58.1,
+    "vdot": 58.0,
     "E": [
      260,
      289
@@ -1353,91 +957,45 @@
    }
   },
   {
-   "id": "brec",
-   "from": "2027-05-17",
-   "to": "2027-05-30",
-   "vdot": 57,
-   "focus": "Só se for fazer Berlim: 2 semanas de recuperação real depois da maratona.",
-   "intensity_days": 0,
-   "name": "Plano B · Recuperação",
-   "track": "B",
-   "paces": {
-    "vdot": 57,
-    "E": [
-     264,
-     294
-    ],
-    "M": 243,
-    "HM": 232,
-    "T": 229,
-    "I": 212,
-    "R": 199
-   }
-  },
-  {
-   "id": "bbuild",
-   "from": "2027-05-31",
-   "to": "2027-07-18",
-   "vdot": 58,
-   "focus": "Volta gradual a 85–100 km; limiar e longos até 30 km.",
+   "id": "mpeak",
+   "from": "2027-03-29",
+   "to": "2027-04-25",
+   "vdot": 58.8,
+   "focus": "Quatro semanas de pico (90–98 km): longos de 30–34 km com até 22 km a 3:55; ensaio geral em 25/04.",
    "intensity_days": 2,
-   "name": "Plano B · Reconstrução",
-   "track": "B",
+   "name": "Maratona: pico",
    "paces": {
-    "vdot": 58,
+    "vdot": 58.8,
     "E": [
-     260,
-     289
-    ],
-    "M": 239,
-    "HM": 229,
-    "T": 226,
-    "I": 209,
-    "R": 196
-   }
-  },
-  {
-   "id": "bspec",
-   "from": "2027-07-19",
-   "to": "2027-09-05",
-   "vdot": 59,
-   "focus": "Longos de 32–35 km com 20–22 km no pace; meia de controle em 22/08; dobras só ≥100 km.",
-   "intensity_days": 2,
-   "name": "Plano B · Específico Berlim",
-   "track": "B",
-   "paces": {
-    "vdot": 59,
-    "E": [
-     256,
-     285
+     258,
+     286
     ],
     "M": 236,
-    "HM": 225,
-    "T": 223,
+    "HM": 226,
+    "T": 224,
     "I": 206,
-    "R": 193
+    "R": 194
    }
   },
   {
-   "id": "btaper",
-   "from": "2027-09-06",
-   "to": "2027-09-26",
+   "id": "taperm",
+   "from": "2027-04-26",
+   "to": "2027-05-16",
    "vdot": 59.3,
-   "focus": "Polimento de 3 semanas: −15%, −30%, −55%.",
+   "focus": "Polimento de 3 semanas: −15%, −30%, semana da prova; intensidade mantida no pace-alvo (3:55).",
    "intensity_days": 2,
-   "name": "Plano B · Polimento Berlim",
-   "track": "B",
+   "name": "Polimento Golden Run",
    "paces": {
     "vdot": 59.3,
     "E": [
-     255,
+     256,
      284
     ],
     "M": 235,
     "HM": 225,
     "T": 222,
     "I": 205,
-    "R": 192
+    "R": 193
    }
   }
  ],
@@ -1448,26 +1006,23 @@
    "date": "2026-12-06",
    "dist_km": 22,
    "target_s": 5390,
-   "vdot_needed": 53.8,
-   "track": "A"
+   "vdot_needed": 53.8
   },
   {
    "id": "hm_sp",
    "name": "Meia Internacional de SP (controle)",
    "date": "2027-01-24",
    "dist_km": 21.0975,
-   "target_s": 5040,
-   "vdot_needed": 55.2,
-   "track": "A"
+   "target_s": 5010,
+   "vdot_needed": 55.6
   },
   {
    "id": "rehearsal",
-   "name": "Ensaio 34 km (22 km a 3:59)",
+   "name": "Ensaio 34 km (22 km a 3:55)",
    "date": "2027-04-25",
    "dist_km": 34,
    "target_s": null,
    "vdot_needed": null,
-   "track": "A",
    "kind": "treino-chave"
   },
   {
@@ -1475,41 +1030,21 @@
    "name": "ASICS Golden Run (maratona)",
    "date": "2027-05-16",
    "dist_km": 42.195,
-   "target_s": 10080,
-   "vdot_needed": 58.1,
-   "track": "A",
-   "goal": "Boston Qualifier (janela 2028: 19/09/2026 – set/2027)"
-  },
-  {
-   "id": "hmtest",
-   "name": "Meia de controle (Plano B)",
-   "date": "2027-08-22",
-   "dist_km": 21.0975,
-   "target_s": 4755,
-   "vdot_needed": 59.0,
-   "track": "B"
-  },
-  {
-   "id": "berlin",
-   "name": "Maratona de Berlim (Plano B)",
-   "date": "2027-09-26",
-   "dist_km": 42.195,
    "target_s": 9900,
    "vdot_needed": 59.3,
-   "track": "B",
-   "condition": "Sorteio em 03/12/2026 e recuperação da Golden Run"
+   "goal": "Boston Qualifier (janela 2028: 19/09/2026 – set/2027)"
   }
  ],
  "rules": [
-  "Prova-alvo: ASICS Golden Run, maratona plana na Marginal, Dom 16/05/2027 — 2:48:00 (3:59/km) para o Boston Qualifier.",
-  "Bloco da maratona de 20 semanas a partir de 28/12/2026; pico de 95–98 km/sem (sem dobras até a Golden Run).",
+  "Prova-alvo única: ASICS Golden Run, maratona plana na Marginal, Dom 16/05/2027 — 2:45:00 (3:55/km) para o Boston Qualifier. Berlim saiu do plano (não fui sorteado).",
+  "Bloco da maratona de 20 semanas a partir de 28/12/2026; pico de 95–98 km/sem, sem dobras.",
   "Aumento de até ~10–15% sobre a última semana cheia; 3 semanas de carga, 1 de alívio (−20 a −25%).",
+  "Dezembro e janeiro: bike 2×/sem, 45–75' leves (FC 115–128, cadência 85–95). Soma aeróbio sem impacto e permite subir a corrida devagar. Não entra nos km, não substitui treino da assessoria e não vai no dia de descanso nem na véspera de qualidade ou longo.",
   "1 dia de descanso por semana (móvel) e 1 dia bem leve de até 6–7 km.",
   "Médio-longo na quarta: 12–16 km; 18 km só com 100+ km.",
-  "Dobras só a partir de 100 km/semana (na prática, só no Plano B).",
+  "Dobras só a partir de 100 km/semana (o pico do plano fica abaixo disso).",
   "2 dias de qualidade + longo.",
-  "Pace-alvo de prova (3:59) a partir de janeiro; os demais paces seguem o VDOT da fase e são recalibrados no 22K (06/12) e na meia de SP (24/01).",
-  "~80% do tempo abaixo de LV1 (133 bpm); 2× força por semana (30–40 min).",
-  "Plano B (Berlim, 26/09): só se sair o sorteio e a recuperação da Golden Run for boa; 19 semanas entre as duas provas."
+  "Pace-alvo de prova (3:55) a partir de janeiro; os demais paces seguem o VDOT da fase e são recalibrados no 22K (06/12) e na meia de SP (24/01).",
+  "~80% do tempo abaixo de LV1 (133 bpm); 2× força por semana (30–40 min)."
  ]
 }
