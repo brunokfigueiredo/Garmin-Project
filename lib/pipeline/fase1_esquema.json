@@ -209,12 +209,12 @@
      "start_local": null,
      "distance_m": 21097.5,
      "goal_type": "fitness_test",
-     "target_s": 5040,
+     "target_s": 5010,
      "target_range_s": null,
-     "target_pace_s_per_km": 238.9,
+     "target_pace_s_per_km": 237.5,
      "priority": "B",
      "status": "planned",
-     "notes": "Prova de controle 16 semanas antes da Golden Run: até 1:24:00 (VDOT 55). Abaixo de 1:22:30 = adiantado; acima de 1:25 = rever o alvo de 2:48."
+     "notes": "Prova de controle 16 semanas antes da Golden Run: até 1:23:30 (VDOT 55,6). Abaixo de 1:22:00 = adiantado; acima de 1:24:30 = alvo realista vira 2:48."
     },
     {
      "race_id": "meia-2027-05",
@@ -237,12 +237,12 @@
      "start_local": null,
      "distance_m": 42195,
      "goal_type": "A_race",
-     "target_s": 10080,
+     "target_s": 9900,
      "target_range_s": null,
-     "target_pace_s_per_km": 238.9,
+     "target_pace_s_per_km": 234.6,
      "priority": "A",
      "status": "planned",
-     "notes": "Prova-alvo de 2027 (definida em 12/11/2026): maratona plana na Marginal, 2:48:00 (3:59/km) para o Boston Qualifier (janela 2028). Confirmar se o percurso é certificado."
+     "notes": "Prova-alvo única de 2027: maratona plana na Marginal. Meta revista em 03/12/2026 para 2:45:00 (3:55/km), antes 2:48. Boston Qualifier (janela 2028). Confirmar se o percurso é certificado."
     },
     {
      "race_id": "maratona-2027-h2",
@@ -258,8 +258,8 @@
      "target_range_s": null,
      "target_pace_s_per_km": 234.6,
      "priority": "B",
-     "status": "planned",
-     "notes": "Plano B desde 12/11/2026: só se sair no sorteio (resultado 03/12/2026) e a recuperação da Golden Run for boa. Meta 2:45 (3:55/km)."
+     "status": "cancelled",
+     "notes": "Cancelada em 03/12/2026: não foi sorteado para Berlim. Foco total na ASICS Golden Run (2:45)."
     }
    ]
   },
