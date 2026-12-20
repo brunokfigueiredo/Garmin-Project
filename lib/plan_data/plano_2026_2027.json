@@ -68,7 +68,7 @@
    "deload": false,
    "race": null,
    "q1": "Ter: 8×400 m a 3:30 r 1' + 3 km a 4:05",
-   "q2": "Sex: 8 km contínuos a 4:05–4:08 (ensaio da prova)",
+   "q2": "Sex: 8 km contínuos a 4:05–4:08",
    "note": "Longo 20 km todo leve.",
    "inc_vs_last_full_pct": 4,
    "doubles": false,
@@ -82,12 +82,12 @@
    "end": "2026-12-06",
    "phase": "tf",
    "km": 42,
-   "long_km": 22,
+   "long_km": 16,
    "deload": false,
-   "race": "Track&Field 22K · Dom 06/12 · alvo 4:05/km (1:29:50)",
+   "race": null,
    "q1": "Ter: 3×2 km a 4:05 r 2'",
    "q2": "Qui: 6 km leve + 4 educativos",
-   "note": "Polimento. Saída a 4:08–4:10; segure 4:05 só se a FC estiver ≤ 165 no km 10.",
+   "note": "Semana mais leve.",
    "inc_vs_last_full_pct": -25,
    "doubles": false,
    "mid_long_km": "10–12",
@@ -105,7 +105,7 @@
    "race": null,
    "q1": "Só corridas leves",
    "q2": "Sáb: educativos",
-   "note": "Recuperação do 22K; força leve. Paces da fase seguinte recalibrados pelo resultado.",
+   "note": "Recuperação; força leve.",
    "inc_vs_last_full_pct": -25,
    "doubles": false,
    "mid_long_km": "10–12",
@@ -115,7 +115,7 @@
     "sessions": 2,
     "min": "45–60'",
     "hr": "115–128 bpm",
-    "note": "Recuperação do 22K: bike no lugar de parte das rodagens, bem leve."
+    "note": "Bike no lugar de parte das rodagens, bem leve."
    }
   },
   {
@@ -243,23 +243,23 @@
    "start": "2027-01-18",
    "end": "2027-01-24",
    "phase": "mbase",
-   "km": 64,
-   "long_km": 21.1,
+   "km": 74,
+   "long_km": 24,
    "deload": false,
-   "race": "Meia Internacional de SP · Dom 24/01 · alvo ≤ 1:23:30 (3:57/km, VDOT 55,6)",
+   "race": null,
    "q1": "Ter: 5×1 km a limiar r 1'",
-   "q2": "Sex: 6 km leve + 4 acelerações",
-   "note": "Prova de controle (16 sem antes). Abaixo de 1:22:00 (VDOT 56,8) = adiantado; acima de 1:24:30 = rever o alvo (2:48).",
-   "inc_vs_last_full_pct": -11,
+   "q2": "Sex: 8 km a 3:55 (pace-alvo)",
+   "note": "Longo 24 km com 2×5 km a 3:55 r 1 km leve.",
+   "inc_vs_last_full_pct": 3,
    "doubles": false,
-   "mid_long_km": "12–14",
-   "long_share_pct": null,
+   "mid_long_km": "14–16",
+   "long_share_pct": 32,
    "source": "projeção",
    "bike": {
-    "sessions": 1,
-    "min": "45'",
+    "sessions": 2,
+    "min": "60'",
     "hr": "115–128 bpm",
-    "note": "Só uma, até quinta: nada de bike nos 2 dias antes da meia."
+    "note": ""
    }
   },
   {
@@ -273,8 +273,8 @@
    "race": null,
    "q1": "Ter: só leve",
    "q2": "Sex: fartlek 8×2'/1'",
-   "note": "Alívio pós-meia.",
-   "inc_vs_last_full_pct": -22,
+   "note": "Alívio.",
+   "inc_vs_last_full_pct": -24,
    "doubles": false,
    "mid_long_km": "12–14",
    "long_share_pct": 32,
@@ -283,7 +283,7 @@
     "sessions": 2,
     "min": "60'",
     "hr": "115–128 bpm",
-    "note": "Pós-meia: bike ajuda a recuperar sem impacto."
+    "note": "Bike ajuda a recuperar sem impacto."
    }
   },
   {
@@ -298,7 +298,7 @@
    "q1": "Ter: 6×1000 m a I r 2'",
    "q2": "Sex: 10 km a 3:55 (pace-alvo)",
    "note": "Longo 26 km leve (FC ≤ 140).",
-   "inc_vs_last_full_pct": 3,
+   "inc_vs_last_full_pct": 0,
    "doubles": false,
    "mid_long_km": "14–16",
    "long_share_pct": 35,
@@ -802,7 +802,7 @@
     235,
     250
    ],
-   "ref": "Pace de meia 4:12 (VDOT 52) · meta do 22K 4:05",
+   "ref": "Pace de meia 4:12 (VDOT 52)",
    "flag": "faster"
   },
   {
@@ -835,9 +835,9 @@
    "from": "2026-11-02",
    "to": "2026-12-06",
    "vdot": 52,
-   "focus": "Ritmo de prova 4:05 e limiar; volume voltando ao de setembro (~50 km).",
+   "focus": "Limiar e ritmo 4:05; volume voltando ao de setembro (~50 km).",
    "intensity_days": 2,
-   "name": "Preparação 22K",
+   "name": "Volume e limiar",
    "paces": {
     "vdot": 52,
     "E": [
@@ -856,9 +856,9 @@
    "from": "2026-12-07",
    "to": "2026-12-13",
    "vdot": 53,
-   "focus": "Só leve + força + bike 2× (45–60' leves); recalibrar paces pelo 22K.",
+   "focus": "Só leve + força + bike 2× (45–60' leves).",
    "intensity_days": 0,
-   "name": "Recuperação 22K",
+   "name": "Recuperação",
    "paces": {
     "vdot": 53,
     "E": [
@@ -898,7 +898,7 @@
    "from": "2027-01-04",
    "to": "2027-01-31",
    "vdot": 55.5,
-   "focus": "Início do bloco de 20 semanas (28/12). Limiar, longos até 24 km, primeiros km no pace-alvo (3:55). Bike 2×/sem até o fim de janeiro. Meia Internacional de SP em 24/01 como controle.",
+   "focus": "Início do bloco de 20 semanas (28/12). Limiar, longos até 24 km, primeiros km no pace-alvo (3:55). Bike 2×/sem até o fim de janeiro.",
    "intensity_days": 2,
    "name": "Maratona: base",
    "paces": {
@@ -1001,22 +1001,6 @@
  ],
  "races": [
   {
-   "id": "tf",
-   "name": "Track&Field 22K",
-   "date": "2026-12-06",
-   "dist_km": 22,
-   "target_s": 5390,
-   "vdot_needed": 53.8
-  },
-  {
-   "id": "hm_sp",
-   "name": "Meia Internacional de SP (controle)",
-   "date": "2027-01-24",
-   "dist_km": 21.0975,
-   "target_s": 5010,
-   "vdot_needed": 55.6
-  },
-  {
    "id": "rehearsal",
    "name": "Ensaio 34 km (22 km a 3:55)",
    "date": "2027-04-25",
@@ -1044,7 +1028,7 @@
   "Médio-longo na quarta: 12–16 km; 18 km só com 100+ km.",
   "Dobras só a partir de 100 km/semana (o pico do plano fica abaixo disso).",
   "2 dias de qualidade + longo.",
-  "Pace-alvo de prova (3:55) a partir de janeiro; os demais paces seguem o VDOT da fase e são recalibrados no 22K (06/12) e na meia de SP (24/01).",
+  "Pace-alvo de prova (3:55) a partir de janeiro; os demais paces seguem o VDOT da fase e são recalibrados pelos treinos-chave e pela evolução do VDOT medido.",
   "~80% do tempo abaixo de LV1 (133 bpm); 2× força por semana (30–40 min)."
  ]
 }

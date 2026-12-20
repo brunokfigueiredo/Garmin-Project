@@ -40,7 +40,7 @@ FORMULAS = {
     "decoupling_last_long_pct": "desacoplamento pace:FC da última corrida longa (10%–95% do tempo, em movimento): (EF 1ª metade − EF 2ª)/EF 1ª × 100; < 5% = boa base aeróbica",
     "vdot": "Daniels: VO2 = −4,60 + 0,182258v + 0,000104v² (v m/min); %máx = 0,8 + 0,1894393e^(−0,012778t) + 0,2989558e^(−0,1932605t); VDOT = VO2/%máx. VDOT atual = maior VDOT de corridas ≥ 5 km e ≥ 15 min nos últimos 120 dias (subestima se não houve esforço máximo)",
     "riegel": "t2 = t1 × (d2/d1)^1,06, a partir do melhor esforço de 120 d",
-    "predictions": "garmin (Race Predictor; 22K via Riegel a partir da meia), vdot, riegel; blended = média das disponíveis; gap_s_per_km = (blended − meta)/km",
+    "predictions": "garmin (Race Predictor; outras distâncias via Riegel a partir da meia), vdot, riegel; blended = média das disponíveis; gap_s_per_km = (blended − meta)/km",
     "readiness_score": "0–100 = 25% forma (100 − |TSB%CTL − 10| × 1,6) + 25% HRV (100 dentro da faixa; −4 pts por 1% abaixo do limite inferior) + 20% sono 14 d (½ score médio + 50 × horas/7,5 h) + 15% consistência (semanas com ≥ 4 corridas nas últimas 6) + 15% previsão vs meta da próxima prova (100 se gap ≤ 0; 0 se ≥ +15 s/km)",
 }
 
@@ -140,7 +140,7 @@ def main(nd, out, as_of=None):
     A = json.load(open(f"{nd}/activities.json")); DT = {d["activity_id"]: d for d in json.load(open(f"{nd}/activity_details.json"))}
     W = {w["date"]: w for w in json.load(open(f"{nd}/daily_wellness.json"))}
     P = {p["date"]: p for p in json.load(open(f"{nd}/daily_performance.json"))}
-    G = json.load(open(f"{nd}/gear.json")); R = [r for r in json.load(open(f"{nd}/races_and_goals.json")) if r.get("status") != "cancelled"]  # provas canceladas saem da prontidão e das previsões
+    G = json.load(open(f"{nd}/gear.json")); R = [r for r in json.load(open(f"{nd}/races_and_goals.json")) if r.get("status") not in ("cancelled", "completed")]  # provas canceladas saem da prontidão e das previsões
     C = {c["activity_id"]: c for c in (json.load(open(f"{nd}/activity_cpet.json")) if os.path.exists(f"{nd}/activity_cpet.json") else [])}
     LTH = json.load(open(f"{nd}/lactate_threshold_history.json")) if os.path.exists(f"{nd}/lactate_threshold_history.json") else []
     as_of = as_of or max(W)

@@ -185,7 +185,7 @@
      "target_pace_s_per_km": 253.1,
      "priority": "B",
      "status": "cancelled",
-     "notes": "Cancelada em 13/10/2026: viagem no fim de semana da prova. Foco passa a ser o Track&Field 22K de 06/12."
+     "notes": "Cancelada em 13/10/2026: viagem no fim de semana da prova."
     },
     {
      "race_id": "tf-vila-olimpia-22k-2026",
@@ -198,8 +198,8 @@
      "target_range_s": null,
      "target_pace_s_per_km": 245.0,
      "priority": "A",
-     "status": "planned",
-     "notes": "Meta revista em 02/11/2026: sustentar 4:05/km nos 22 km (1:29:50). Antes: 3:47,5/km (meia eq. 1:20), que passou para a meia de maio/2027. Não está no calendário Garmin.",
+     "status": "completed",
+     "notes": "Prova realizada em 06/12/2026; saiu do painel em 20/12/2026.",
      "target_equivalent_half_s": 5169
     },
     {
@@ -213,8 +213,8 @@
      "target_range_s": null,
      "target_pace_s_per_km": 237.5,
      "priority": "B",
-     "status": "planned",
-     "notes": "Prova de controle 16 semanas antes da Golden Run: até 1:23:30 (VDOT 55,6). Abaixo de 1:22:00 = adiantado; acima de 1:24:30 = alvo realista vira 2:48."
+     "status": "cancelled",
+     "notes": "Removida em 20/12/2026: Bruno decidiu não fazer a prova de controle."
     },
     {
      "race_id": "meia-2027-05",

@@ -36,7 +36,7 @@ def main(nd, dd, out, wfrom="2025-04-06"):
             "derived_metrics": pick(der, PICK["derived_metrics"]),
             "alerts": pick(L(f"{dd}/alerts.json"), PICK["alerts"]),
             "gear": pick(L(f"{nd}/gear.json"), PICK["gear"]),
-            "races_and_goals": pick([r for r in L(f"{nd}/races_and_goals.json") if r.get("status") != "cancelled"], PICK["races_and_goals"]),
+            "races_and_goals": pick([r for r in L(f"{nd}/races_and_goals.json") if r.get("status") not in ("cancelled", "completed")], PICK["races_and_goals"]),
         },
         "report": L(f"{dd}/daily_report.json"),
         "formulas": L(f"{dd}/formulas.json"),

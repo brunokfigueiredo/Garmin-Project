@@ -259,7 +259,7 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
   <section id="performance">
     <h2>Performance</h2>
     <div class="grid g2">
-      <div class="panel"><h3>Previsão de meia (Garmin) vs metas</h3><p class="sub">tempo previsto para 21,1 km · linhas = metas</p><div class="legend"><span><i style="--c:var(--s1)"></i>Race Predictor 21k</span><span><i class="dash" style="--c:var(--s3)"></i>meia de controle 24/01/27 · 1:23:30</span></div><div class="chart" id="c-pred"></div></div>
+      <div class="panel"><h3>Previsão de meia (Garmin)</h3><p class="sub">tempo previsto para 21,1 km</p><div class="legend"><span><i style="--c:var(--s1)"></i>Race Predictor 21k</span></div><div class="chart" id="c-pred"></div></div>
       <div class="panel"><h3>VO2máx e VDOT</h3><p class="sub">VO2máx do Garmin (dias com atualização) e VDOT do melhor esforço em 120 d · linha = 57,4 medido no teste</p><div class="legend"><span><i style="--c:var(--s1)"></i>VO2máx</span><span><i style="--c:var(--s2)"></i>VDOT</span><span><i class="dash" style="--c:var(--ink-3)"></i>teste 13/02/26</span></div><div class="chart" id="c-vo2"></div></div>
     </div>
     <div class="panel" style="margin-top:14px"><h3>Previsões por prova</h3><p class="sub">combinada = média de Garmin, VDOT e Riegel · gap positivo = mais lento que a meta</p><div class="tbl"><table id="pred-table"></table></div><p class="small" id="vdot-src"></p></div>
@@ -280,7 +280,7 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
   </section>
 
   <section id="plano">
-    <h2>Plano · 22K e Golden Run 2:45 (BQ)</h2>
+    <h2>Plano · Golden Run 2:45 (BQ)</h2>
   <div class="plsec">
     
     <p class="sub">Os treinos vêm do calendário do Garmin, onde a assessoria deixa ~2 semanas planejadas. Depois desse horizonte, a carga é uma projeção: bloco de 20 semanas a partir de 28/12 para a ASICS Golden Run (16/05/2027, 2:45 a 3:55/km), com pico de 95–98 km. Em dezembro e janeiro entram 2 bikes leves por semana para construir o aeróbio sem subir a corrida de uma vez.</p>
@@ -311,7 +311,7 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
 
   <div class="plsec">
     <h3>Paces de referência por fase</h3>
-    <p class="sub">Referência para ler as janelas da assessoria, pela fórmula de Daniels e pelo VDOT previsto para a fase. São provisórios: cada checkpoint (22K, teste de 10 km, meia) recalibra a tabela pelo resultado real, e não pela meta. O fácil vale pela FC: até 133 bpm (LV1 do seu teste).</p>
+    <p class="sub">Referência para ler as janelas da assessoria, pela fórmula de Daniels e pelo VDOT previsto para a fase. São provisórios: os treinos-chave (como o ensaio de 34 km) recalibram a tabela pelo resultado real, e não pela meta. O fácil vale pela FC: até 133 bpm (LV1 do seu teste).</p>
     <div class="panel tbl"><table id="pl-paces"></table></div>
   </div>
 
@@ -486,8 +486,8 @@ function render(){
   const asof = STATE.data_through || today.date;
   $("#asof").textContent = `dados até ${fmtDY(asof)}`;
   // Hoje
-  const nextRace = [...C.races_and_goals].filter(r => r.date && r.date >= asof && r.status !== "cancelled").sort((a,b)=>a.date.localeCompare(b.date))[0];
-  $("#ready-lbl").textContent = nextRace ? `Prontidão para prova · ${nextRace.name.replace(/ Vila Olímpia II/,"")}` : "Prontidão para prova";
+  const nextRace = [...C.races_and_goals].filter(r => r.date && r.date >= asof && !["cancelled","completed"].includes(r.status)).sort((a,b)=>a.date.localeCompare(b.date))[0];
+  $("#ready-lbl").textContent = nextRace ? `Prontidão para prova · ${nextRace.name}` : "Prontidão para prova";
   const score = today.readiness_score ?? R.readiness?.score;
   $("#ready").innerHTML = `${score ?? "–"}<span>/100</span>`;
   const comps = today.readiness_components || R.readiness?.components || {};
@@ -544,7 +544,7 @@ function render(){
   // Performance
   const P = [...C.daily_performance].sort((a,b)=>a.date.localeCompare(b.date));
   const P365 = P.filter(p => p.date >= addDays(asof,-364));
-  chart($("#c-pred"), {label:"Previsão 21k", dates:P365.map(p=>p.date), yFmt:v=>fmtT(v), refs:[{y:5010,color:cssv("--s3"),label:"1:23:30"}], series:[{name:"Previsão 21k",color:cssv("--s1"),values:P365.map(p=>p.race_pred_21k_s??null),fmt:v=>fmtT(v)}]});
+  chart($("#c-pred"), {label:"Previsão 21k", dates:P365.map(p=>p.date), yFmt:v=>fmtT(v), refs:[], series:[{name:"Previsão 21k",color:cssv("--s1"),values:P365.map(p=>p.race_pred_21k_s??null),fmt:v=>fmtT(v)}]});
   const vs = (R.vdot_series||[]); const vmap = {}; vs.forEach(v => vmap[v.date] = v.vdot);
   const pv = P365.filter((p,i)=>!p.vo2max_is_carried || vmap[p.date]!=null || i===P365.length-1);
   chart($("#c-vo2"), {label:"VO2máx e VDOT", dates:pv.map(p=>p.date), yFmt:v=>nf(v,0), refs:[{y:57.4,color:cssv("--ink-3"),label:"teste 57,4"}], series:[{name:"VO2máx",color:cssv("--s1"),values:pv.map(p=>p.vo2max_is_carried?null:p.vo2max),fmt:v=>nf(v,1),dots:true},{name:"VDOT",color:cssv("--s2"),values:pv.map(p=>vmap[p.date]??null),fmt:v=>nf(v,1),dots:true}]});
@@ -704,7 +704,7 @@ const a = ACT.weeks[cur.start] || {km:0, runs:0};
 const pct = Math.min(100, a.km / cur.km * 100);
 const cards = [`<div class="panel"><h3>Semana ${cur.n} de ${W.length} · ${dm(cur.start)}–${dm(cur.end)}</h3><div class="big num">${nf(a.km,1)}<small>de ${cur.km} km</small></div><div class="bar" role="img" aria-label="${Math.round(pct)}% do plano da semana"><i style="width:${pct}%"></i></div><dl class="kv"><dt>Fase</dt><dd>${esc(PHN[cur.phase])}</dd><dt>Fonte</dt><dd>${cur.source === "assessoria" ? `assessoria · ${cur.coach_sessions} treinos` : "projeção"}</dd><dt>Longo</dt><dd>${cur.long_km} km</dd></dl></div>`];
 const now = PLAN.reference.now_vdot;
-for (const id of ["tf","hm_sp","mar"]) {
+for (const id of ["mar"]) {
   const r = PLAN.races.find(x => x.id === id); if (!r) continue;
   const gap = r.vdot_needed - now;
   cards.push(`<div class="panel"><h3>${esc(r.name)}</h3><div class="big num">${days(today, r.date)}<small>dias · ${dmy(r.date)}</small></div><dl class="kv"><dt>Meta</dt><dd>${fmtT(r.target_s)} · ${fmtP(r.target_s / r.dist_km)}/km</dd><dt>VDOT exigido</dt><dd>${nf(r.vdot_needed,1)}</dd><dt>VDOT hoje (estimado)</dt><dd>${nf(now,1)}</dd><dt>Falta</dt><dd class="${gap>5?'bad':gap>2.5?'warn':'good'}">+${nf(gap,1)}</dd></dl></div>`);
@@ -712,7 +712,7 @@ for (const id of ["tf","hm_sp","mar"]) {
 $("#pl-cards").innerHTML = cards.join("");
 
 // ---------- legenda ----------
-const phs = [["tf","22K"],["base","Base"],["mbase","Maratona: base"],["mbuild","Construção"],["mspec","Específico e pico"],["taperm","Polimento"]];
+const phs = [["tf","Volume e limiar"],["base","Base"],["mbase","Maratona: base"],["mbuild","Construção"],["mspec","Específico e pico"],["taperm","Polimento"]];
 $("#pl-legend").innerHTML = phs.map(([k,n]) => `<span><i style="--c:var(${PHC[k]});opacity:.45"></i>${n}</span>`).join("") + `<span><i style="--c:transparent;border:1.5px solid var(--ink)"></i>assessoria</span><span><i style="--c:var(--ink)"></i>realizado</span><span><i class="line" style="--c:var(--ink-2)"></i>longão</span><span><i style="--c:var(--s3)"></i>bike (dez–jan)</span>`;
 
 // ---------- gráfico de carga ----------
@@ -855,8 +855,6 @@ $("#pl-eval").innerHTML = `<thead><tr><th>Treino</th><th>Métrica</th><th>O que 
 
 // ---------- checkpoints ----------
 const CK = [
-  ["06/12/26","Track&Field 22K","≤ 1:29:50 (4:05)","VDOT ≥ 53,8: segue o plano. 52–53,8: segue, paces da tabela. < 52: base mais longa, meta da meia revista."],
-  ["24/01/27","Meia Internacional de SP","≤ 1:23:30 (3:57)","< 1:22:00 (VDOT ≥ 56,8): adiantado, paces da construção sobem. 1:22:00–1:23:30: segue para 2:45. 1:23:30–1:24:30: segue, mas com 2:48 como plano realista. > 1:24:30: alvo 2:48–2:50."],
   ["25/04/27","Ensaio 34 km","22 km a 3:55","FC estável (deriva < 5 bpm) e últimos km sem queda: largar a 3:55. Sofrendo no fim: largar a 3:58–3:59 (2:48, ainda BQ com folga)."],
   ["16/05/27","ASICS Golden Run","2:45:00 (3:55)","Meta principal: 2:45 e BQ com folga (índice 2:55 / 3:00)."],
 ];
@@ -865,8 +863,7 @@ $("#pl-checks").innerHTML = `<thead><tr><th>Data</th><th>Prova</th><th>Meta</th>
 const R = PLAN.reference;
 $("#pl-honest").innerHTML = `<ul class="clean">
 <li>A Golden Run em 2:45 pede VDOT <b class="num">59,3</b> (2:48 pediria 58,1), acima do que você já atingiu. Seu melhor até hoje é <b class="num">${nf(R.best_2025_vdot,1)}</b> (previsão de meia de 2025) e Chicago 2:58 foi <b class="num">${nf(R.chicago_vdot,1)}</b>. Hoje a estimativa está em <b class="num">${nf(R.now_vdot,1)}</b>, depois de semanas de volume baixo.</li>
-<li>São ~8–9 pontos de VDOT em 23 semanas, mas boa parte é recuperar o nível de 2025. Chicago (2:58) ficou abaixo da sua forma na época; um percurso plano e um ritmo regular a 3:55 ajudam a fechar essa diferença. A meia de 24/01 diz se 2:45 se sustenta ou se 2:48 vira o alvo realista — o BQ fica garantido nas duas.</li>
-<li>O 22K a 4:05 também é ambicioso para 5 semanas (VDOT 53,8). Ele mede onde você está; não vale forçar a carga para chegar lá.</li>
+<li>São ~8–9 pontos de VDOT em 23 semanas, mas boa parte é recuperar o nível de 2025. Chicago (2:58) ficou abaixo da sua forma na época; um percurso plano e um ritmo regular a 3:55 ajudam a fechar essa diferença. O ensaio de 34 km (25/04) diz se 2:45 se sustenta ou se 2:48 vira o alvo realista — o BQ fica garantido nas duas.</li>
 <li>O que mais deve render, pelos seus dados: deixar os leves realmente leves (hoje 63% do tempo fica entre LV1 e LV2), consistência de 6–7 corridas por semana, força e, em dez–jan, a bike somando aeróbio sem impacto.</li></ul>`;
 
 // ---------- método ----------
