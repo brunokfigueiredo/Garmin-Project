@@ -782,8 +782,11 @@ const DOW = ["dom","seg","ter","qua","qui","sex","sáb"];
 const dw = d => `${DOW[new Date(dnum(d)).getUTCDay()]} ${dm(d)}`;
 const PF = Object.fromEntries(PLAN.phases.map(p => [p.id, p.focus])); PF.rec = "Recuperação: só leve.";
 const DONE = Object.fromEntries((PLAN.coach.workouts || []).filter(c => c.done).map(c => [c.date, c.done]));
-$("#pl-coach-sub").innerHTML = CO.length ? `${CO.length} treinos da assessoria lidos do calendário (atualizado em ${dmy(PLAN.coach.read_at)}), de ${dm(CO[0].date)} a ${dm(CO[CO.length-1].date)}.` : "Nenhum treino da assessoria no calendário do Garmin.";
-$("#pl-coach").innerHTML = CO.map(c => {
+const hojeSP = new Date().toLocaleDateString("en-CA", {timeZone: "America/Sao_Paulo"});
+const fim14 = new Date(dnum(hojeSP) + 13*864e5).toISOString().slice(0,10);
+const CO14 = CO.filter(c => c.date >= hojeSP && c.date <= fim14);
+$("#pl-coach-sub").innerHTML = CO14.length ? `${CO14.length} treinos da assessoria de ${dm(hojeSP)} a ${dm(fim14)} (calendário lido em ${dmy(PLAN.coach.read_at)}).` : `Nenhum treino da assessoria no calendário do Garmin entre ${dm(hojeSP)} e ${dm(fim14)}.`;
+$("#pl-coach").innerHTML = CO14.map(c => {
   const d = DONE[c.date];
   const st = d ? `<div class="st">Feito: <b class="num">${nf(d.km,1)} km · ${d.min}' · ${fmtP(d.pace)}/km · FC ${d.hr}</b>. ${esc(d.verdict)}</div>` : (c.date < today ? `<div class="st warn">Sem atividade registrada.</div>` : "");
   return `<div class="day ${d ? "done" : (c.date < today ? "miss" : "")}"><span class="dt">${dw(c.date)}</span><span>${esc(c.text)}</span><span class="num muted">${nf(c.km,1)} km · ${c.min}'</span><span class="tg">${c.targets.map(x => `${esc(x.what)} ${fmtP(x.pace[0])}–${fmtP(x.pace[1])}`).join(" · ")}</span>${st}</div>`;
