@@ -127,12 +127,9 @@ details summary{cursor:pointer;font-weight:600}
 #plano .kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:13px;margin:8px 0 0}
 #plano .kv dt{color:var(--ink-3)}
 #plano .kv dd{margin:0;text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
-#plano .bar{height:10px;background:var(--grid);border-radius:5px;overflow:hidden;margin-top:10px}
-#plano .bar i{display:block;height:100%;background:var(--accent)}
 #plano .pill{display:inline-flex;align-items:center;gap:6px;font:600 11px var(--body);text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:999px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);white-space:nowrap}
 #plano .pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
 #plano .note{font-size:13px;color:var(--ink-2)}
-#plano .chart-x{overflow-x:auto}
 #plano .chart{min-width:760px}
 #plano .chart svg{display:block;width:100%}
 #plano .chart text{fill:var(--ink-3);font:11px var(--mono)}
@@ -146,25 +143,8 @@ details summary{cursor:pointer;font-weight:600}
 #plano th, #plano td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
 #plano th{font:600 11px var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);white-space:nowrap}
 #plano td.n, #plano th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
-#plano tr.phase td{background:var(--bg);font:600 13px var(--display);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2)}
-#plano tr.now td{background:color-mix(in srgb,var(--accent) 10%,transparent)}
-#plano tr.wk-race td:first-child{box-shadow:inset 3px 0 0 var(--s2)}
-#plano tr.phase td{cursor:pointer;user-select:none}
-#plano tr.phase td:hover{background:var(--panel)}
-#plano tr.phase .ph-meta{float:right;font:400 12px var(--body);text-transform:none;letter-spacing:0;color:var(--ink-3)}
-#plano tr.phase .ph-meta b{color:var(--s2);font-weight:600}
-#plano tr.phase .caret{display:inline-block;width:7px;height:7px;margin:0 10px 2px 2px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg);transition:transform .2s ease}
-#plano tr.phase.closed .caret{transform:rotate(-45deg)}
-#plano tr.phase td:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
-#plano tr.wk[hidden]{display:none}
-#plano .wk-tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
-#plano .wk-tools button{font:600 12px var(--body);padding:4px 10px;border-radius:999px;border:1px solid var(--rule);background:var(--panel);color:var(--ink-2);cursor:pointer}
-#plano .wk-tools button:hover{color:var(--ink)}
-@media (max-width:640px){#plano tr.phase .ph-meta{float:none;display:block;margin-top:2px}}
 #plano .chip{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
 #plano .small{font-size:11px}
-#plano .src{display:inline-block;font:600 10px var(--body);text-transform:uppercase;letter-spacing:.06em;padding:1px 6px;border-radius:4px;border:1px solid var(--rule);color:var(--ink-2)}
-#plano .src.coach{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 #plano .days{display:grid;gap:8px}
 #plano .day{display:grid;grid-template-columns:86px 1fr auto;gap:2px 12px;align-items:baseline;padding:10px 12px;border-radius:8px;background:var(--bg)}
 #plano .day .dt{font:600 14px var(--display);text-transform:uppercase;letter-spacing:.04em}
@@ -180,17 +160,82 @@ details summary{cursor:pointer;font-weight:600}
 #plano ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 #plano ul.clean li{padding-left:14px;position:relative}
 #plano ul.clean li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--ink-3)}
-#plano .phases{display:grid;gap:8px}
-#plano .ph{display:grid;grid-template-columns:150px 1fr auto;gap:4px 14px;align-items:baseline;padding:10px 12px;border-radius:8px;background:var(--bg);border-left:4px solid var(--c)}
-#plano .ph b{font:600 15px var(--display);text-transform:uppercase;letter-spacing:.04em}
-#plano .ph .d{font:12px var(--mono);color:var(--ink-3)}
-@media (max-width:640px){#plano .ph{grid-template-columns:1fr}}
 #plano details summary{cursor:pointer;font-weight:600}
 #plano .callout{border:1px solid var(--rule);border-left:4px solid var(--warn);border-radius:8px;padding:12px 14px;background:var(--panel)}
-@media (prefers-reduced-motion:no-preference){#plano .bar i{transition:width .5s ease}}
+/* ---------- seção Shape ---------- */
+#shape .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;overflow:hidden}
+#shape .three>div{padding:16px;border-left:1px solid var(--rule)}
+#shape .three>div:first-child{border:0}
+#shape .three b{display:block;font:700 clamp(34px,8.6vw,60px)/1 var(--display);margin:4px 0}
+#shape .three span, #shape .three small{font-size:14px;color:var(--ink-2);display:block;line-height:1.35}
+#shape .three .pace{font-family:var(--mono);font-size:14px;color:var(--ink)}
+#shape .three .proj{background:var(--accent);color:var(--accent-ink)}
+#shape .three .proj *{color:var(--accent-ink)}
+@media(max-width:480px){#shape .three>div{padding:12px 10px}}
+#shape .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:820px){#shape .duo{grid-template-columns:minmax(0,1fr);gap:0}}
+#shape .wkh{display:flex;align-items:center;gap:8px}
+#shape .wkh div{flex:1;text-align:center;font-size:14px;color:var(--ink-2)}
+#shape .wkh strong{display:block;font:600 19px/1.2 var(--display);text-transform:uppercase;color:var(--ink)}
+#shape button{font:600 15px var(--body);min-height:44px;min-width:44px;border-radius:8px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer;padding:6px 12px}
+#shape button:disabled{opacity:.35;cursor:default}
+#shape button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#shape :is(button,input):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#shape #sh-ring{display:block;width:100%;max-width:340px;margin:4px auto}
+#shape #sh-ring text{fill:var(--ink-2);font:600 14px var(--body);text-anchor:middle}
+#shape #sh-ring .big{font:700 62px var(--display);fill:var(--ink)}
+#shape #sh-wknote{font-size:15px;text-align:center;color:var(--ink-2)}
+#shape .key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--ink-2);margin:4px 0 8px}
+#shape .key span{display:inline-flex;align-items:center;gap:6px}
+#shape .key i{width:14px;height:10px;border-radius:2px;background:var(--c)}
+#shape .key i.o{background:none;border:1.5px solid var(--accent)}
+#shape .key i.d{height:0;border-top:3px dotted var(--s2);background:none;border-radius:0}
+#shape .key i.l{height:3px}
+#shape .ctl{padding:10px 0;border-top:1px solid var(--rule)}
+#shape .ctl:first-of-type{border:0}
+#shape .ctl label, #shape .ctl .lb{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+#shape .ctl output{flex:none;font-family:var(--mono);font-weight:500;white-space:nowrap}
+#shape .ctl input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--accent)}
+#shape .ctl small{display:block;font-size:14px;color:var(--ink-2);line-height:1.4}
+#shape .seg{display:flex;gap:6px;margin:8px 0}
+#shape .seg button{flex:1;line-height:1.2}
+#shape .chk{align-items:center;justify-content:flex-start!important;min-height:44px}
+#shape .chk input{width:22px;height:22px;accent-color:var(--accent);flex:none}
+#shape .vac{border-top:1px solid var(--rule);padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr) auto;gap:8px 14px;align-items:end}
+#shape .vac label{font-size:14px;font-weight:600;display:block}
+#shape .vac label span{display:flex;justify-content:space-between;gap:8px}
+#shape .vac output{font-family:var(--mono);font-weight:500}
+#shape .vac input[type=date]{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin-top:4px;padding:0 10px;font:16px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px}
+#shape .vac input[type=range]{width:100%;height:44px;margin:4px 0 0;accent-color:var(--accent)}
+#shape .vac p{grid-column:1/-1;font-size:14px;color:var(--ink-2)}
+#shape .vac p.err{color:var(--crit);font-weight:600}
+@media(max-width:700px){#shape .vac{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#shape .vac .pc{grid-column:1/-1}#shape .vac button{grid-column:1/-1}}
+#shape .ch svg{display:block;width:100%;overflow:visible}
+#shape .ch text{fill:var(--ink-2);font:13px var(--mono)}
+#shape .read{margin-top:8px;font-size:15px;min-height:1.6em;color:var(--ink)}
+#shape .ev div{display:grid;grid-template-columns:minmax(0,150px) 1fr 62px;gap:10px;align-items:center;padding:7px 0;font-size:15px;line-height:1.25}
+#shape .ev i{display:block;height:20px;border-radius:3px;background:var(--c)}
+#shape .ev b{font:500 14px var(--mono);text-align:right}
+#shape .ev .me{font-weight:600}
+#shape table{border-collapse:collapse;width:100%;font-size:15px}
+#shape th, #shape td{padding:9px 6px;border-bottom:1px solid var(--rule);text-align:right}
+#shape th{font-size:14px;font-weight:600;color:var(--ink-2)}
+#shape td{font-family:var(--mono);font-size:14px}
+#shape th:first-child, #shape td:first-child{text-align:left;font-family:var(--body)}
+#shape ul{margin:0;padding-left:18px;font-size:15px}
+#shape li{margin-bottom:8px}
+#shape .panel{margin-bottom:14px}
+#shape h3{font-size:19px}
+#shape p{margin:0}
+#shape .sub{color:var(--ink-2);font-size:14px;margin:0 0 12px;max-width:72ch}
+#shape .lead{font-size:18px;line-height:1.45;max-width:62ch;margin-bottom:18px}
+#shape td, #shape th{white-space:nowrap;text-transform:none;letter-spacing:0}
+#shape tr.now td{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+#shape .warnmsg{color:var(--crit);font-weight:600}
+#shape :is(button,input){-webkit-tap-highlight-color:transparent}
 /* Modo clean / escuro */
 .theme-btn{font:600 12px var(--body);padding:4px 10px;border-radius:999px;align-self:center}
-/* Seções recolhíveis (todas depois das 4 primeiras) */
+/* Seções recolhíveis (todas depois das 5 primeiras) */
 section.collapsible>h2{cursor:pointer;display:flex;align-items:center;gap:10px;user-select:none;padding:10px 12px;margin-inline:-12px;border-radius:8px}
 section.collapsible>h2:hover{background:var(--panel)}
 section.collapsible>h2:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -206,7 +251,7 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
 <body>
 <header class="top"><div class="topbar">
   <div class="brand">Painel de Treino <small id="asof">carregando…</small></div>
-  <nav aria-label="Seções"><a href="#hoje">Hoje</a><a href="#recuperacao">Recuperação</a><a href="#carga">Carga</a><a href="#performance">Performance</a><a href="#teste">Teste</a><a href="#plano">Plano</a><a href="#alertas">Alertas</a><a href="#dados">Dados</a></nav>
+  <nav aria-label="Seções"><a href="#hoje">Hoje</a><a href="#shape">Shape</a><a href="#recuperacao">Recuperação</a><a href="#carga">Carga</a><a href="#performance">Performance</a><a href="#teste">Teste</a><a href="#plano">Plano</a><a href="#alertas">Alertas</a><a href="#dados">Dados</a></nav>
   <button type="button" class="theme-btn" id="theme-btn" aria-label="Alternar tema"></button>
 </div></header>
 
@@ -232,6 +277,82 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
       </div>
     </div>
     <div class="grid g3" id="races" style="margin-top:14px"></div>
+  </section>
+
+  <section id="shape">
+    <h2>Shape · Golden Run 16/05</h2>
+<p class="lead" id="sh-lead"></p>
+
+<div class="panel three" aria-live="polite">
+ <div><span>Hoje</span><b id="sh-t0"></b><span class="pace" id="sh-p0"></span><small id="sh-r0"></small></div>
+ <div class="proj"><span>No dia da prova</span><b id="sh-t1"></b><span class="pace" id="sh-p1"></span><small id="sh-r1"></small></div>
+ <div><span>Meta</span><b id="sh-t2"></b><span class="pace" id="sh-p2"></span><small id="sh-r2"></small></div>
+</div>
+
+<div class="duo">
+ <div class="panel">
+  <div class="wkh"><button type="button" id="sh-prev" aria-label="Semana anterior">‹</button><div><strong id="sh-wkt"></strong><span id="sh-wks"></span></div><button type="button" id="sh-next" aria-label="Próxima semana">›</button></div>
+  <svg id="sh-ring" viewBox="-25 10 390 320" role="img"></svg>
+  <div class="key" style="justify-content:center"><span><i style="--c:var(--accent)"></i>feito</span><span><i class="o"></i>assessoria</span><span><i style="--c:color-mix(in srgb,var(--accent) 30%,var(--panel))"></i>sugestão do modelo</span></div>
+  <p id="sh-wknote"></p>
+ </div>
+ <div class="panel">
+  <h3>Ajuste a meta</h3>
+  <div class="ctl"><label for="sh-goal">Tempo na maratona <output id="sh-goalo"></output></label><input type="range" id="sh-goal" min="9600" max="11400" step="60" value="9900"></div>
+  <div class="ctl"><label for="sh-tp">Ritmo médio dos treinos no bloco final <output id="sh-tpo"></output></label><input type="range" id="sh-tp" min="270" max="315" step="1" value="286"><small>Todos os km somados, do leve ao forte. <span id="sh-tpn"></span> Antes de Chicago: 4:46.</small></div>
+  <div class="ctl"><div class="lb">Dias de corrida acima de 75 km</div><div class="seg"><button type="button" id="sh-d6d" aria-pressed="true">6 dias com dobras</button><button type="button" id="sh-d6" aria-pressed="false">6 dias sem dobras</button><button type="button" id="sh-d5d" aria-pressed="false">5 dias com dobras</button></div><small id="sh-dnote"></small></div>
+  <div class="ctl"><label for="sh-pk">Maior semana permitida <output id="sh-pko"></output></label><input type="range" id="sh-pk" min="70" max="130" step="5" value="105"><small>Sua maior semana nos ciclos analisados foi de 97 km, em abril de 2025. O padrão fica 8% acima.</small></div>
+
+ </div>
+</div>
+
+<div class="panel"><h3>Férias e viagens</h3>
+ <p class="sub">Informe o começo, o fim e quanto do volume você acha que consegue manter. A projeção recalcula na hora.</p>
+ <div id="sh-vacs"></div>
+ <button type="button" id="sh-vadd">Adicionar período</button>
+ <p class="sub" id="sh-vsum" style="margin:12px 0 0" aria-live="polite"></p>
+ <p class="sub" id="sh-save" style="margin:4px 0 0" role="status"></p>
+</div>
+
+<div class="panel">
+ <h3>Volume semanal até a prova</h3>
+ <p class="sub" id="sh-volsub"></p>
+ <div class="key"><span><i style="--c:var(--accent)"></i>volume-alvo do modelo</span><span><i style="--c:color-mix(in srgb,var(--accent) 45%,var(--panel))"></i>com férias</span><span><i style="--c:var(--ink)"></i>feito</span><span><i class="l" style="--c:var(--s1)"></i>assessoria</span><span><i class="l" style="--c:var(--s2)"></i>longão</span></div>
+ <div class="ch"><svg id="sh-vol" height="240" role="img" aria-label="Volume semanal feito, requerido e longão"></svg></div>
+ <p class="read" id="sh-volread"></p>
+</div>
+<div class="panel"><h3>Você e outros amadores</h3>
+ <p class="sub">Média de km por semana no ciclo de maratona, sem o polimento.</p>
+ <div class="ev" id="sh-ev"></div>
+ <p class="sub" style="margin:10px 0 0">Verde: você. Cinza: corredores da Maratona de Londres 2026 com relógio COROS, por tempo de chegada. São associações, não garantia: quem corre mais rápido também tende a ter mais anos de treino.</p>
+</div>
+<div class="panel"><h3>Semana a semana</h3>
+ <p class="sub">O alvo é sempre a projeção do modelo. Os treinos da assessoria aparecem ao lado e não mudam o alvo. Em “Dias”, “6+1d” quer dizer 6 dias de corrida e 1 dobra.</p>
+ <div class="tbl"><table><thead><tr><th>Início</th><th>Alvo</th><th>Assessoria</th><th>Feito</th><th>Longão</th><th>Dias</th><th>Fase</th></tr></thead><tbody id="sh-wt"></tbody></table></div>
+</div>
+<div class="panel">
+ <h3>Evolução do shape</h3>
+ <p class="sub">Tempo de maratona que o treino das 8 semanas anteriores sustenta. Quanto mais alto, mais rápido.</p>
+ <div class="key"><span><i class="l" style="--c:var(--s1)"></i>calculado</span><span><i class="d" style="border-color:var(--accent)"></i>projetado</span><span><i class="l" style="--c:var(--s2)"></i>meta</span></div>
+ <div class="ch"><svg id="sh-shp" height="260" role="img" aria-label="Evolução do shape de maratona"></svg></div>
+ <p class="read" id="sh-shpread"></p>
+</div>
+
+<div class="duo">
+ <div class="panel"><h3>O que mais mexe no resultado</h3><ul id="sh-lev"></ul></div>
+ <div class="panel"><h3>O modelo nas suas maratonas</h3>
+  <table><thead><tr><th>Prova</th><th>km/sem</th><th>Modelo</th><th>Real</th></tr></thead><tbody id="sh-bt"></tbody></table>
+  <p class="sub" style="margin:10px 0 0">SP City 2026 ficou fora porque você correu como pacer. São só três provas: leia o shape como faixa, não como tempo exato.</p></div>
+</div>
+<div class="panel"><h3>De onde vêm as regras</h3><ul>
+<li><b>Tempo de prova:</b> fórmula de Tanda (2011), com volume e ritmo médio de 8 semanas, ajustada pelas suas maratonas.</li>
+<li><b>Subida de volume:</b> cerca de 8% sobre a última semana cheia, com alívio de 20% a cada 4 semanas. A regra dos 10% por semana não tem boa sustentação científica; este é um critério prudente.</li>
+<li><b>Longão:</b> no máximo 10% acima do maior dos últimos 30 dias. Acima disso, um estudo com 5.205 corredores achou 64% mais lesões. Teto de 34 km, alternando com semanas de 28 km no bloco final.</li>
+<li><b>Férias:</b> o corte vale dia a dia. Uma semana de férias já conta como alívio. Depois de uma semana com menos de 65% do volume, a volta é a 85%. O plano tenta compensar nas outras semanas, sem passar do seu teto.</li>
+<li><b>Dias e dobras:</b> até 75 km, 5 dias bastam. Acima disso, você escolhe entre 6 dias com dobras, 6 dias sem dobras e 5 dias com dobras, nunca dividindo o longão nem o médio-longo. É lógica de treino: não há estudo que mostre um formato claramente melhor.</li>
+<li><b>Intensidade:</b> maioria leve. No Strava, os mais rápidos somam volume quase todo em ritmo leve.</li>
+<li><b>Polimento:</b> 3 semanas sempre caindo. Em 158 mil amadores, esse padrão se associou a 5 min 32 s a menos que um polimento mínimo.</li></ul>
+<p class="sub" style="margin:8px 0 0">Não é o algoritmo do Kaizen, que é fechado. Bike, subida e calor ainda não entram na conta.</p></div>
   </section>
 
   <section id="recuperacao">
@@ -283,7 +404,7 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
     <h2>Plano · Golden Run 2:45 (BQ)</h2>
   <div class="plsec">
     
-    <p class="sub">Os treinos vêm do calendário do Garmin, onde a assessoria deixa ~2 semanas planejadas. Depois desse horizonte, a carga é uma projeção: bloco de 20 semanas a partir de 28/12 para a ASICS Golden Run (16/05/2027, 2:45 a 3:55/km), com pico de 95–98 km. Em dezembro e janeiro entram 2 bikes leves por semana para construir o aeróbio sem subir a corrida de uma vez.</p>
+    <p class="sub">Treinos publicados pela assessoria no calendário do Garmin (~2 semanas) e referências de pace. O volume-alvo de cada semana está em <a href="#shape">Shape</a> e não muda quando a assessoria publica treinos.</p>
     <div class="grid g4" id="pl-cards"></div>
   </div>
 
@@ -296,15 +417,7 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
   </div>
 
   <div class="plsec">
-    <h3>Carga semanal: plano × realizado</h3>
-    <div class="legend" id="pl-legend"></div>
-    <div class="panel" style="position:relative"><div class="chart-x"><div class="chart" id="pl-c-load"></div></div></div>
-    <p class="sub" style="margin-top:8px">Barras com contorno = semanas da assessoria (soma dos treinos no Garmin). Barras claras = projeção (cor da fase). Barras escuras = km realizados. Linha = longão planejado; pontos = maior corrida da semana. Tracejado: linha de 100 km (dobras liberadas). Marcas verdes na base = bikes planejadas na semana (dez–jan); círculo cheio = bike feita.</p>
-  </div>
-
-  <div class="plsec">
     <div class="grid g2">
-      <div class="panel"><h3>Fases</h3><div class="phases" id="pl-phases"></div></div>
       <div class="panel"><h3>VDOT: onde estou e onde preciso chegar</h3><p class="sub">VDOT de Daniels (desempenho equivalente). Pontos = o que cada prova exige. Linhas = referências suas.</p><div style="position:relative"><div id="pl-c-vdot"></div></div><div id="pl-vdot-note" class="note"></div></div>
     </div>
   </div>
@@ -316,15 +429,7 @@ section.collapsible:not(.collapsed)>h2 .hint{display:none}
   </div>
 
   <div class="plsec">
-    <h3>Semana a semana</h3>
-    <p class="sub">Semanas com a etiqueta <b>assessoria</b> usam os treinos do calendário. As demais mostram só a carga projetada e o foco da fase, até a assessoria publicar os treinos. Δ = aumento sobre a última semana cheia. Toque no nome de uma fase para recolher ou expandir.</p>
-    <div class="wk-tools"><button type="button" id="pl-wk-open">Expandir todas</button><button type="button" id="pl-wk-close">Recolher todas</button><button type="button" id="pl-wk-now">Só a fase atual</button></div>
-    <div class="panel tbl"><table id="pl-weeks"></table></div>
-  </div>
-
-  <div class="plsec">
     <div class="grid g2">
-      <div class="panel"><h3>Regras da projeção</h3><p class="sub">Valem para a carga das semanas sem treino publicado. Se a assessoria planejar acima disso, o painel avisa.</p><ul class="clean note" id="pl-rules"></ul></div>
       <div class="panel"><h3>Como vou avaliar seus treinos</h3><p class="sub">Cada treino feito é casado com o treino do mesmo dia no calendário. Exemplo real: a corrida de 02/11.</p><div class="tbl"><table id="pl-eval"></table></div></div>
     </div>
   </div>
@@ -672,7 +777,7 @@ if (window.matchMedia) matchMedia("(prefers-color-scheme: dark)").addEventListen
 new MutationObserver(() => STATE && render()).observe(document.documentElement, {attributes:true, attributeFilter:["data-theme"]});
 
 fetch("/api/data", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(s => { STATE = s; render(); })
+  .then(s => { STATE = s; window.__panelData = s; dispatchEvent(new Event("panel-data")); render(); })
   .catch(() => { $("#summary").innerHTML = '<li>Não consegui carregar os dados do painel (data.json).</li>'; });
 })();
 </script>
@@ -694,15 +799,12 @@ const PHC = {tf:"--p-tf",base:"--p-base",dev:"--p-dev",trip:"--p-trip",hm:"--p-h
 const PHN = Object.fromEntries(PLAN.phases.map(p => [p.id, p.name])); PHN.rec = "Recuperação";
 const today = ACT.through;
 const W = PLAN.weeks;
-const cur = W.find(w => w.start <= today && today <= w.end) || W[0];
 const CO = (PLAN.coach && PLAN.coach.workouts) || [];
 const dnum = s => Date.UTC(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10));
 const days = (a,b) => Math.round((dnum(b)-dnum(a))/864e5);
 
 // ---------- cards ----------
-const a = ACT.weeks[cur.start] || {km:0, runs:0};
-const pct = Math.min(100, a.km / cur.km * 100);
-const cards = [`<div class="panel"><h3>Semana ${cur.n} de ${W.length} · ${dm(cur.start)}–${dm(cur.end)}</h3><div class="big num">${nf(a.km,1)}<small>de ${cur.km} km</small></div><div class="bar" role="img" aria-label="${Math.round(pct)}% do plano da semana"><i style="width:${pct}%"></i></div><dl class="kv"><dt>Fase</dt><dd>${esc(PHN[cur.phase])}</dd><dt>Fonte</dt><dd>${cur.source === "assessoria" ? `assessoria · ${cur.coach_sessions} treinos` : "projeção"}</dd><dt>Longo</dt><dd>${cur.long_km} km</dd></dl></div>`];
+const cards = [];
 const now = PLAN.reference.now_vdot;
 for (const id of ["mar"]) {
   const r = PLAN.races.find(x => x.id === id); if (!r) continue;
@@ -710,49 +812,6 @@ for (const id of ["mar"]) {
   cards.push(`<div class="panel"><h3>${esc(r.name)}</h3><div class="big num">${days(today, r.date)}<small>dias · ${dmy(r.date)}</small></div><dl class="kv"><dt>Meta</dt><dd>${fmtT(r.target_s)} · ${fmtP(r.target_s / r.dist_km)}/km</dd><dt>VDOT exigido</dt><dd>${nf(r.vdot_needed,1)}</dd><dt>VDOT hoje (estimado)</dt><dd>${nf(now,1)}</dd><dt>Falta</dt><dd class="${gap>5?'bad':gap>2.5?'warn':'good'}">+${nf(gap,1)}</dd></dl></div>`);
 }
 $("#pl-cards").innerHTML = cards.join("");
-
-// ---------- legenda ----------
-const phs = [["tf","Volume e limiar"],["base","Base"],["mbase","Maratona: base"],["mbuild","Construção"],["mspec","Específico e pico"],["taperm","Polimento"]];
-$("#pl-legend").innerHTML = phs.map(([k,n]) => `<span><i style="--c:var(${PHC[k]});opacity:.45"></i>${n}</span>`).join("") + `<span><i style="--c:transparent;border:1.5px solid var(--ink)"></i>assessoria</span><span><i style="--c:var(--ink)"></i>realizado</span><span><i class="line" style="--c:var(--ink-2)"></i>longão</span><span><i style="--c:var(--s3)"></i>bike (dez–jan)</span>`;
-
-// ---------- gráfico de carga ----------
-function loadChart(){
-  const el = $("#pl-c-load"), Wd = Math.max(760, el.clientWidth), H = 300, m = {l:40,r:12,t:26,b:30};
-  const iw = Wd - m.l - m.r, ih = H - m.t - m.b, n = W.length, bw = iw / n, max = 120;
-  const y = v => m.t + ih - v / max * ih, x = i => m.l + bw * i;
-  let s = `<svg viewBox="0 0 ${Wd} ${H}" height="${H}" role="img" aria-label="Carga semanal planejada e realizada">`;
-  for (let v = 0; v <= max; v += 20) s += `<line x1="${m.l}" x2="${Wd-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
-  s += `<line x1="${m.l}" x2="${Wd-m.r}" y1="${y(100)}" y2="${y(100)}" stroke="var(--ink-3)" stroke-width="1" stroke-dasharray="3 4"/><text x="${Wd-m.r}" y="${y(100)-5}" text-anchor="end">100 km · dobras</text>`;
-  W.forEach((w,i) => {
-    const bx = x(i) + 2, bwi = Math.max(2, bw - 4);
-    s += `<rect x="${bx}" y="${y(w.km)}" width="${bwi}" height="${ih - (y(w.km) - m.t)}" rx="2" fill="var(${PHC[w.phase]})" opacity="${w.source==="assessoria" ? .7 : w.deload ? .28 : .45}"/>`;
-    if (w.source === "assessoria") s += `<rect x="${bx}" y="${y(w.km)}" width="${bwi}" height="${ih - (y(w.km) - m.t)}" rx="2" fill="none" stroke="var(--ink)" stroke-width="1.5"/>`;
-    const ac = ACT.weeks[w.start];
-    if (ac) s += `<rect x="${bx + bwi*0.22}" y="${y(ac.km)}" width="${bwi*0.56}" height="${ih - (y(ac.km) - m.t)}" rx="2" fill="var(--ink)"/>`;
-    if (w.bike) for (let k = 0; k < w.bike.sessions; k++) { const cx = x(i) + bw/2 + (k - (w.bike.sessions-1)/2) * 7, done = ac && (ac.bike_n || 0) > k; s += `<circle cx="${cx}" cy="${m.t+ih-6}" r="2.8" fill="${done ? "var(--s3)" : "var(--panel)"}" stroke="var(--s3)" stroke-width="1.5"/>`; }
-    if (w.race) s += `<path d="M${x(i)+bw/2-5},${m.t-14} l5,8 l5,-8z" fill="var(--s2)"/>`;
-    if (i % 4 === 0) s += `<text x="${x(i)+bw/2}" y="${H-10}" text-anchor="middle">${dm(w.start)}</text>`;
-  });
-  let d = ""; W.forEach((w,i) => { d += `${i?"L":"M"}${(x(i)+bw/2).toFixed(1)},${y(w.long_km).toFixed(1)}`; });
-  s += `<path d="${d}" fill="none" stroke="var(--ink-2)" stroke-width="1.5"/>`;
-  W.forEach((w,i) => { const ac = ACT.weeks[w.start]; if (ac) s += `<circle cx="${x(i)+bw/2}" cy="${y(ac.long_km)}" r="3.5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2"/>`; });
-  const ci = W.indexOf(cur);
-  s += `<rect x="${x(ci)}" y="${m.t}" width="${bw}" height="${ih}" fill="none" stroke="var(--accent)" stroke-width="1.5" rx="3"/>`;
-  s += `<rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" class="hit"/></svg><div class="tip" hidden></div>`;
-  el.innerHTML = s;
-  const svg = el.querySelector("svg"), tip = el.querySelector(".tip");
-  svg.addEventListener("pointermove", ev => {
-    const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * Wd / r.width;
-    const i = Math.max(0, Math.min(n-1, Math.floor((px - m.l) / bw))), w = W[i], ac = ACT.weeks[w.start];
-    tip.innerHTML = `<b>Semana ${w.n}</b> · ${w.source} · ${dm(w.start)}–${dm(w.end)}<br>${esc(PHN[w.phase])}${w.deload?" · alívio":""}<br>Plano <b class="num">${w.km} km</b> · longão ${w.long_km} km${ac?`<br>Realizado <b class="num">${nf(ac.km,1)} km</b> em ${ac.runs} corridas`:""}${w.bike?`<br>Bike: ${w.bike.sessions}× ${esc(w.bike.min)}${ac&&ac.bike_n?` · feitas ${ac.bike_n} (${ac.bike_min}')`:""}`:""}${w.race?`<br><span style="color:var(--s2)">● ${esc(w.race)}</span>`:""}`;
-    tip.hidden = false;
-    const tx = (x(i) + bw/2) / Wd * r.width; tip.style.left = Math.max(0, Math.min(r.width - 280, tx + 12)) + "px"; tip.style.top = "8px";
-  });
-  svg.addEventListener("pointerleave", () => tip.hidden = true);
-}
-
-// ---------- fases ----------
-$("#pl-phases").innerHTML = PLAN.phases.map(p => `<div class="ph" style="--c:var(${PHC[p.id]})"><b>${esc(p.name)}</b><span class="note">${esc(p.focus)}</span><span class="d">${dm(p.from)}–${dmy(p.to)}</span></div>`).join("");
 
 // ---------- VDOT ----------
 function vdotChart(){
@@ -775,12 +834,11 @@ function vdotChart(){
 
 // ---------- paces ----------
 $("#pl-paces").innerHTML = `<thead><tr><th>Fase</th><th class="n">VDOT</th><th class="n">Fácil (≤133 bpm)</th><th class="n">Maratona</th><th class="n">Meia</th><th class="n">Limiar (~LV2)</th><th class="n">Intervalado (I)</th><th class="n">Repetição (R)</th></tr></thead><tbody>` +
-  PLAN.phases.filter(p => p.id !== "trip").map(p => { const q = p.paces; return `<tr><td><span class="chip" style="--c:var(${PHC[p.id]})"></span>${esc(p.name)}</td><td class="n">${nf(q.vdot,1)}</td><td class="n">${fmtP(q.E[0])}–${fmtP(q.E[1])}</td><td class="n">${fmtP(q.M)}</td><td class="n">${fmtP(q.HM)}</td><td class="n">${fmtP(q.T)}</td><td class="n">${fmtP(q.I)}</td><td class="n">${fmtP(q.R)}</td></tr>`; }).join("") + `</tbody>`;
+  PLAN.phases.filter(p => p.id !== "trip").map(p => { const q = p.paces; return `<tr><td><span class="chip" style="--c:var(${PHC[p.id]})"></span>${esc(p.name)}<div class="small muted">${dm(p.from)}–${dm(p.to)}</div></td><td class="n">${nf(q.vdot,1)}</td><td class="n">${fmtP(q.E[0])}–${fmtP(q.E[1])}</td><td class="n">${fmtP(q.M)}</td><td class="n">${fmtP(q.HM)}</td><td class="n">${fmtP(q.T)}</td><td class="n">${fmtP(q.I)}</td><td class="n">${fmtP(q.R)}</td></tr>`; }).join("") + `</tbody>`;
 
 // ---------- assessoria ----------
 const DOW = ["dom","seg","ter","qua","qui","sex","sáb"];
 const dw = d => `${DOW[new Date(dnum(d)).getUTCDay()]} ${dm(d)}`;
-const PF = Object.fromEntries(PLAN.phases.map(p => [p.id, p.focus])); PF.rec = "Recuperação: só leve.";
 const DONE = Object.fromEntries((PLAN.coach.workouts || []).filter(c => c.done).map(c => [c.date, c.done]));
 const hojeSP = new Date().toLocaleDateString("en-CA", {timeZone: "America/Sao_Paulo"});
 const fim14 = new Date(dnum(hojeSP) + 13*864e5).toISOString().slice(0,10);
@@ -798,52 +856,8 @@ if (easyDone.length) { const hrs = easyDone.map(c => c.done.hr), hi = easyDone.f
 const fastCoach = CO.filter(c => c.date >= today && c.targets.some(t => t.pace[0] < (PLAN.reference.lv2_pace_now || 250)));
 if (fastCoach.length) obs.push(`${fastCoach.length} treino(s) à frente com blocos mais rápidos que o seu limiar atual (~${fmtP(PLAN.reference.lv2_pace_now || 250)}/km na FC de LV2): o painel mede a deriva de FC nesses blocos.`);
 const wkNow = W.find(w => w.start <= today && today <= w.end), wkPrevStart = wkNow ? new Date(dnum(wkNow.start) - 7*864e5).toISOString().slice(0,10) : null;
-if (wkNow && wkNow.source === "assessoria" && ACT.weeks[wkPrevStart]) { const prev = ACT.weeks[wkPrevStart].km; if (wkNow.km > prev * 1.3) obs.push(`Semana planejada com ${wkNow.km} km depois de ${nf(prev,0)} km feitos na anterior (+${Math.round((wkNow.km/prev-1)*100)}%). O painel acompanha a recuperação (HRV, FC de repouso, sono).`); }
+if (wkNow && wkNow.coach_km && ACT.weeks[wkPrevStart]) { const prev = ACT.weeks[wkPrevStart].km; if (wkNow.coach_km > prev * 1.3) obs.push(`Semana da assessoria com ${nf(wkNow.coach_km,0)} km depois de ${nf(prev,0)} km feitos na anterior (+${Math.round((wkNow.coach_km/prev-1)*100)}%). O painel acompanha a recuperação (HRV, FC de repouso, sono).`); }
 $("#pl-obs").innerHTML = obs.length ? obs.map(x => `<li>${esc(x)}</li>`).join("") : "<li>Nada fora do esperado nos treinos da assessoria.</li>";
-
-// ---------- semanas ----------
-// Agrupa semanas consecutivas da mesma fase (a fase "rec" aparece mais de uma vez).
-const groups = [];
-for (const w of W) { const g = groups[groups.length-1]; if (g && g.phase === w.phase) g.weeks.push(w); else groups.push({phase: w.phase, weeks: [w]}); }
-const WK_KEY = "painel-wk-closed";
-let wkClosed = null; try { wkClosed = JSON.parse(localStorage.getItem(WK_KEY) || "null"); } catch (e) {}
-// Padrão: fases já terminadas começam recolhidas.
-const isClosed = (g, i) => wkClosed ? wkClosed.includes(i) : g.weeks[g.weeks.length-1].end < today;
-let rows = "";
-groups.forEach((g, gi) => {
-  const first = g.weeks[0], last = g.weeks[g.weeks.length-1];
-  const kmTot = g.weeks.reduce((a, w) => a + (w.km || 0), 0);
-  const races = g.weeks.filter(w => w.race).map(w => esc(w.race.split(" · ")[0]));
-  const closed = isClosed(g, gi), hasNow = g.weeks.includes(cur);
-  rows += `<tr class="phase${closed ? " closed" : ""}" data-g="${gi}"><td colspan="9" tabindex="0" role="button" aria-expanded="${!closed}"><span class="caret"></span><span class="chip" style="--c:var(${PHC[g.phase]})"></span>${esc(PHN[g.phase])}<span class="ph-meta">${dm(first.start)}–${dm(last.end)} · ${g.weeks.length} sem. · ${Math.round(kmTot)} km${races.length ? ` · <b>${races.join(" · ")}</b>` : ""}${hasNow ? " · <b>semana atual</b>" : ""}</span></td></tr>`;
-  for (const w of g.weeks) {
-    const ac = ACT.weeks[w.start];
-    const real = ac ? `${nf(ac.km,1)}<div class="small muted">${Math.round(ac.km / w.km * 100)}%</div>` : "–";
-    const inc = w.inc_vs_last_full_pct == null ? "–" : (w.deload || w.race) ? "alívio" : `${w.inc_vs_last_full_pct > 0 ? "+" : ""}${w.inc_vs_last_full_pct}%`;
-    const incCls = typeof w.inc_vs_last_full_pct === "number" && !w.deload && !w.race && w.inc_vs_last_full_pct > 15 ? "warn" : "";
-    rows += `<tr class="wk${w === cur ? " now" : ""}${w.race ? " wk-race" : ""}" data-g="${gi}"${closed ? " hidden" : ""}><td class="n">${w.n}<div class="muted">${dm(w.start)}</div></td><td><span class="src ${w.source === "assessoria" ? "coach" : ""}">${w.source}</span></td><td class="n">${w.km}</td><td class="n">${real}</td><td class="n ${incCls}">${inc}</td><td class="n">${w.long_km}</td><td class="n">${w.bike ? `${w.bike.sessions}× ${esc(w.bike.min)}${ac && ac.bike_n ? `<div class="small muted">feitas ${ac.bike_n}</div>` : ""}` : "–"}</td><td>${w.source === "assessoria" ? CO.filter(c => c.date >= w.start && c.date <= w.end).map(c => `<div><b>${dw(c.date)}</b> ${esc(c.text)} <span class="muted num">${nf(c.km,1)} km</span></div>`).join("") : `<span class="muted">${esc(PF[w.phase] || "")}</span>`}</td><td>${w.race ? `<b style="color:var(--s2)">${esc(w.race)}</b><br>` : ""}${esc(w.note)}${w.doubles ? " Dobras." : ""}${w.bike && w.bike.note ? ` <span class="muted">Bike: ${esc(w.bike.note)}</span>` : ""}</td></tr>`;
-  }
-});
-$("#pl-weeks").innerHTML = `<thead><tr><th class="n">Sem.</th><th>Fonte</th><th class="n">Plano km</th><th class="n">Feito</th><th class="n">Δ</th><th class="n">Longo</th><th class="n">Bike</th><th>Treinos</th><th>Prova / nota</th></tr></thead><tbody>${rows}</tbody>`;
-const wkTbl = $("#pl-weeks");
-const wkSet = (gi, closed) => {
-  const h = wkTbl.querySelector(`tr.phase[data-g="${gi}"]`); if (!h) return;
-  h.classList.toggle("closed", closed); h.firstElementChild.setAttribute("aria-expanded", String(!closed));
-  wkTbl.querySelectorAll(`tr.wk[data-g="${gi}"]`).forEach(r => { r.hidden = closed; });
-};
-const wkSave = () => { const c = [...wkTbl.querySelectorAll("tr.phase.closed")].map(r => +r.dataset.g); try { localStorage.setItem(WK_KEY, JSON.stringify(c)); } catch (e) {} };
-wkTbl.querySelectorAll("tr.phase").forEach(h => {
-  const toggle = () => { wkSet(+h.dataset.g, !h.classList.contains("closed")); wkSave(); };
-  h.addEventListener("click", toggle);
-  h.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
-});
-const nowG = groups.findIndex(g => g.weeks.includes(cur));
-$("#pl-wk-open").addEventListener("click", () => { groups.forEach((g, i) => wkSet(i, false)); wkSave(); });
-$("#pl-wk-close").addEventListener("click", () => { groups.forEach((g, i) => wkSet(i, true)); wkSave(); });
-$("#pl-wk-now").addEventListener("click", () => { groups.forEach((g, i) => wkSet(i, i !== nowG)); wkSave(); });
-
-// ---------- regras ----------
-$("#pl-rules").innerHTML = PLAN.rules.map(r => `<li>${esc(r)}</li>`).join("");
 
 // ---------- avaliação ----------
 const E = [
@@ -874,22 +888,295 @@ const M = [
   "Paces pelo VDOT de Daniels (Daniels' Running Formula), sempre pelo nível atual medido e recalibrados nos checkpoints, nunca pela meta.",
   "Distribuição de intensidade ~80/20 ou piramidal, com zonas ancoradas no seu teste cardiopulmonar (LV1 133, LV2 162 bpm). Seiler (2010); Stöggl & Sperlich (2014); Casado et al. (2022), com maratonistas de elite.",
   "Limiar como principal motor da meia e da maratona: blocos em ~LV2 (cruise intervals, 20–30' contínuos) e, na maratona, longos com blocos no pace de prova, prática de treinadores de elite (Pfitzinger, Canova).",
-  "Progressão de carga: ~10–15% sobre a última semana cheia e 1 semana de alívio a cada 3. A regra dos 10% tem pouca evidência isolada (Damsted et al., 2019); aumentos > 30% por semana se associaram a mais lesão em corredores (Nielsen et al., 2014). A razão aguda/crônica (0,8–1,3, Gabbett 2016) fica como monitor, não como regra rígida.",
-  "Polimento de 3 semanas para cada maratona, cortando 40–60% do volume e mantendo intensidade e frequência: meta-análise de Bosquet et al. (2007).",
   "Força pesada e pliometria 2× por semana melhoram a economia de corrida em ~2–8%: Balsalobre-Fernández et al. (2016) e Blagrove et al. (2018).",
   "Bike como treino cruzado (dez–jan): mantém e desenvolve a parte central do aeróbio (coração, volume de sangue, capilarização) com impacto quase zero, o que permite subir a carga aeróbia total mais rápido que os km. A transferência para a economia de corrida é parcial, então a bike complementa os km e não os substitui; por isso sai do plano quando o bloco específico começa.",
-  "Longão até ~30–35% do volume semanal; os longos de 32–35 km com blocos no pace ficam para as 6–8 semanas finais da maratona.",
 ];
 $("#pl-method").innerHTML = M.map(t => `<li>${esc(t)}</li>`).join("");
 
-loadChart(); vdotChart();
-window.__plRedraw = () => { loadChart(); vdotChart(); };
+vdotChart();
+window.__plRedraw = vdotChart;
 }
 
 fetch("/api/plan", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(p => { renderPlan(p); let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => window.__plRedraw && window.__plRedraw(), 150); }); })
+  .then(p => { window.__panelPlan = p; dispatchEvent(new Event("panel-data")); renderPlan(p); let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => window.__plRedraw && window.__plRedraw(), 150); }); })
   .catch(e => { const el = document.querySelector("#pl-status"); if (el) el.textContent = "A aba Plano ainda não tem dados: ela é gerada pela próxima execução do cron (" + e.message + ")."; });
 })();
+</script>
+
+<script>
+/* Seção Shape: shape atual, pace projetado e volume-alvo até a prova (fórmula de Tanda + ajuste pelas maratonas do Bruno). */
+{
+const $=i=>document.getElementById('sh-'+i);
+// Semanas do ciclo: 0 = 21/12/2026 (ponto de partida), 1..20 até a prova; bloco final = 12..19 (15/03 a 09/05).
+const T0='2026-12-21', WINL=19, NW=20, BASE=51; // BASE: km da semana de partida; ancora a subida e não muda com o tempo
+let WK=[],LG=[],I0=0,CW=0,THRU=T0,RUNS={},COACH=[],BIKE={},K0=0,P0=0,ready=false; // preenchidos por setData()
+const OFF=-21.5, BEST=-27.7, WORST=-4.5, D=42.195;
+const DELOAD=[6,10,14], TAPER={18:.8,19:.6,20:.4};
+const CAP={11:32,12:28,16:28}; // alterna longões no bloco final
+const f0=i=>TAPER[i]||(DELOAD.includes(i)?.8:1);
+const DAYS=['seg','ter','qua','qui','sex','sáb','dom'];
+let CH=0;
+let S={goal:9900,tp:286,pk:105,mode:'6d',vac:[{a:'2027-03-09',b:'2027-03-14',p:70},{a:'2027-03-25',b:'2027-04-11',p:60}]}, wk=1;
+
+const add=(s,n)=>new Date(Date.parse(s+'T00:00:00Z')+n*864e5).toISOString().slice(0,10);
+const dm=s=>s.slice(8)+'/'+s.slice(5,7);
+const ft=s=>{s=Math.round(s);return Math.floor(s/3600)+':'+String(Math.floor(s%3600/60)).padStart(2,'0')};
+const fp=s=>{s=Math.round(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const n1=v=>v.toLocaleString('pt-BR',{maximumFractionDigits:1});
+const pace=(K,P,o)=>17.1+140*Math.exp(-.0053*K)+.55*P+o;
+const win=(a,i)=>{let k=0,t=0;for(let j=Math.max(0,i-7);j<=i;j++){k+=a[j][1];t+=a[j][2]}return[k/8,k?t/k:300]};
+
+const diff=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
+// lê as corridas do painel (/api/data) e os treinos da assessoria (/api/plan)
+function setData(data,plan){
+  const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/Sao_Paulo'}), by={};
+  THRU=data.data_through; RUNS={}; let k56=0,t56=0;
+  for(const a of data.collections.activities){
+    if(!/running/.test(a.sport||'')||!(a.distance_m>0)||!a.duration_s)continue;
+    const km=a.distance_m/1000, n=(new Date(a.date+'T00:00:00Z').getUTCDay()+6)%7, w=add(a.date,-n), x=by[w]||(by[w]=[0,0,0]);
+    x[0]+=km;x[1]+=a.duration_s;x[2]=Math.max(x[2],km);(RUNS[a.date]||(RUNS[a.date]=[])).push(km);
+    const ago=diff(a.date,THRU);if(ago>=0&&ago<56){k56+=km;t56+=a.duration_s}
+  }
+  K0=k56/8;P0=k56?t56/k56:300;
+  CW=Math.max(0,Math.min(NW+1,Math.floor(diff(T0,today)/7)));
+  WK=[];LG=[];for(let d='2025-04-07';d<=add(T0,7*Math.min(CW,NW));d=add(d,7)){const x=by[d]||[0,0,0];WK.push([d,x[0],x[1]]);LG.push(x[2])}
+  I0=diff('2025-04-07',T0)/7;
+  const c=WK.filter(w=>w[0]>='2025-06-16'&&w[0]<='2025-09-15');CH=Math.round(c.reduce((a,w)=>a+w[1],0)/c.length); // Chicago, sem o polimento
+  COACH=((plan&&plan.coach&&plan.coach.workouts)||[]).filter(w=>w.km>0);
+  BIKE={};for(const w of (plan&&plan.weeks)||[])if(w.bike)BIKE[w.start]=w.bike;
+}
+const act=i=>WK[I0+i]?WK[I0+i][1]:0;                       // km feitos na semana i
+const coachWk=i=>{const a=add(T0,7*i),b=add(a,6);return COACH.filter(w=>w.date>=a&&w.date<=b)};
+const sumKm=a=>a.reduce((n,w)=>n+w.km,0);
+const FIRST=add(T0,7), LAST=add(T0,7*NW+6);
+const isD=d=>/^\d{4}-\d\d-\d\d$/.test(d||'');
+const bad=v=>!isD(v.a)||!isD(v.b)?'Preencha as duas datas.':v.b<v.a?'O fim precisa ser depois do começo.':v.b<FIRST||v.a>LAST?'Este período está fora do ciclo até a prova.':'';
+// fração do volume mantida em cada semana, dia a dia; períodos sobrepostos usam o menor percentual
+function vacf(list){
+  const ok=list.filter(v=>!bad(v)),f=[1];
+  for(let i=1;i<=NW;i++){let t=0;for(let k=0;k<7;k++){const d=add(T0,7*i+k);t+=Math.min(1,...ok.filter(v=>v.a<=d&&d<=v.b).map(v=>v.p/100))}f.push(t/7)}
+  return f;
+}
+function model(vac=S.vac){
+  const vf=vacf(vac), back=i=>vf[i-1]<.65&&vf[i]>=.95&&!DELOAD.includes(i)&&!TAPER[i]?.85:1, fac=i=>Math.min(f0(i),vf[i])*back(i);
+  let SHARE=0;for(let i=12;i<=WINL;i++)SHARE+=fac(i)/8; // bloco final como fração do pico
+  const now=pace(K0,P0,OFF), gp=S.goal/D;
+  const inv=o=>{const x=(gp-o-17.1-.55*S.tp)/140;return x>=1?0:x>0?-Math.log(x)/.0053:Infinity};
+  const need=inv(OFF), needB=inv(BEST), peak=Math.max(50,Math.min(S.pk,need/Math.max(.01,SHARE)));
+  const km=[Math.round(act(0))],lg=[LG[I0]],hist=LG.slice(I0-4,I0+1);let full=BASE;
+  for(let i=1;i<=NW;i++){
+    const load=!DELOAD.includes(i)&&!TAPER[i];
+    if(load&&vf[i]>=.85&&back(i)===1)full=Math.min(peak,full*1.08);
+    const v=Math.round(full*fac(i));
+    const L=i===NW?0:Math.floor(Math.min(CAP[i]||34,v*(TAPER[i]?.3:.34),1.1*Math.max(12,...hist.slice(-4))));
+    km.push(v);lg.push(L);hist.push(i<CW?LG[I0+i]:L); // semanas passadas: vale o longão que foi feito
+  }
+  // projeção: semanas passadas = feito; atual = o maior entre feito e alvo; futuras = alvo do modelo
+  const pf=i=>CW>=12?S.tp:P0+(S.tp-P0)*Math.min(1,Math.max(0,(i-CW)/(12-CW)));
+  const all=WK.slice(0,I0+1).map(w=>w.slice());
+  for(let i=1;i<=NW;i++){const d=add(T0,7*i),a=WK[I0+i]||[d,0,0];
+    if(i<CW)all.push(a.slice());else{const k=Math.max(km[i],a[1]);all.push([d,k,a[2]+(k-a[1])*pf(i)])}}
+  const end=I0+WINL,[K1,P1]=win(all,end);
+  const cyc=km.slice(1,18).reduce((a,b)=>a+b)/17;
+  return{vf,now,gp,need,needB,km,lg,all,end,K1,P1,cyc,race:pace(K1,P1,OFF)};
+}
+// distribuição da semana: sexta livre, quinta curta, médio-longo na quarta, longão no sábado.
+// Até 75 km bastam 5 dias. Acima disso entra o domingo (6 dias) e/ou dobras leves. Devolve [dia, km, é dobra].
+function split(v,L,i){
+  if(v<1)return[];
+  let a,over=0;
+  if(i===NW)a=[[0,v*.25],[1,v*.3],[2,v*.25],[4,v*.2]];
+  else{
+    const six=S.mode!=='5d',solo=S.mode==='6',q=Math.min(7,v*.12),m=Math.min(solo&&v>=100?18:16,v*.2),sun=six&&v>75,big=v>75;
+    let rest=v-L-q-m,s0=0;
+    if(sun){s0=Math.min(solo?16:12,rest*.31);rest-=s0}
+    const e=big&&!solo?Math.min(30,rest):rest;over=rest-e;
+    if(over<3){over=0}
+    const ez=over?e:rest;
+    a=[[0,ez/2],[1,ez/2],[2,m],[3,q],[5,L]];if(sun)a.push([6,s0]);
+    if(over){const n=Math.min(3,Math.ceil(over/6.5));[1,0,3].slice(0,n).forEach(d=>a.push([d,over/n,1]))}
+  }
+  a=a.map(([d,k,x])=>[d,Math.round(k),x?1:0]).sort((x,y)=>x[0]-y[0]||x[2]-y[2]);
+  const t=a.find(x=>x[0]===1&&!x[2]);if(t)t[1]+=Math.round(v)-a.reduce((n,x)=>n+x[1],0);
+  return a;
+}
+const plan=(v,L,i)=>{const a=split(v,L,i);return{days:new Set(a.map(x=>x[0])).size,dbl:a.filter(x=>x[2])}};
+const phase=i=>i>=18?'Polimento':DELOAD.includes(i)?'Alívio':i<=5?'Base':i<=9?'Construção':'Específico';
+
+// O que falta para o alvo depois do feito e do que a assessoria marcou: primeiro o longão, depois dias livres, depois dobras.
+const FULL=['segunda','terça','quarta','quinta','sexta','sábado','domingo'];
+function complement(tgt,L,fixed,from,i){
+  let miss=tgt-fixed.reduce((n,x)=>n+x[1],0);const out=[],used=new Set(fixed.map(x=>x[0])),max=tgt>75&&S.mode!=='5d'?6:5;
+  if(miss<5)return out;
+  const push=(d,k,x)=>{k=Math.round(k);if(k>0){out.push([d,k,x?'dbl':'sug']);miss-=k;used.add(d)}};
+  if(L&&!fixed.some(x=>x[1]>=.8*L)&&from<=5&&!used.has(5)&&miss>=.6*L)push(5,Math.min(L,miss));
+  for(const d of[1,0,2,6,3]){if(miss<5||used.size>=max)break;if(d<from||used.has(d))continue;push(d,Math.min(d===3?7:12,miss))}
+  if(miss>=4&&tgt>75&&S.mode!=='6'){const ds=[1,0,3,2].filter(d=>d>=from&&used.has(d)).slice(0,Math.min(3,Math.ceil(miss/7)));const k=miss/ds.length;if(k<=10)ds.forEach(d=>push(d,k,1))}
+  return out;
+}
+function ring(m){
+  const a0=add(T0,7*wk), tgt=Math.round(m.km[wk]), L=m.lg[wk], past=wk===0||wk<CW, C=170, R=118, gap=2.2;
+  const segs=[];for(let d=0;d<7;d++){const day=add(a0,d);if(RUNS[day])RUNS[day].forEach(k=>segs.push([d,k,'done']))}
+  const cw=coachWk(wk), todo=past?[]:cw.filter(w=>w.date>THRU); todo.forEach(w=>segs.push([diff(a0,w.date),w.km,'coach']));
+  const from=THRU<a0?0:diff(a0,THRU)+1, done=segs.reduce((n,x)=>n+(x[2]==='done'?x[1]:0),0);
+  if(!past){if(!segs.length)split(tgt,L,wk).forEach(([d,k,x])=>segs.push([d,k,x?'dbl':'sug']));
+    else if(wk<NW)segs.push(...complement(tgt,L,segs.slice(),from,wk))}
+  const ord={done:0,coach:1,sug:2,dbl:3};segs.sort((x,y)=>x[0]-y[0]||ord[x[2]]-ord[y[2]]);
+  const sum=segs.reduce((n,x)=>n+x[1],0), tot=Math.max(tgt,sum,1);
+  $('wkt').textContent=wk===0?'Ponto de partida':wk===CW?'Esta semana':wk===CW+1?'Próxima semana':'Semana de '+dm(a0);
+  $('wks').textContent=dm(a0)+' a '+dm(add(a0,6))+(wk===0?'':' · '+phase(wk).toLowerCase()+(m.vf[wk]<1?', com férias':''));
+  const pt=(r,d)=>{const t=(d-90)*Math.PI/180;return[(C+r*Math.cos(t)).toFixed(1),(C+r*Math.sin(t)).toFixed(1)]};
+  const arc=(a,b,st)=>{const r1=R+10,r2=R-10,l=b-a>180?1:0;return`<path d="M${pt(r1,a)}A${r1} ${r1} 0 ${l} 1 ${pt(r1,b)}L${pt(r2,b)}A${r2} ${r2} 0 ${l} 0 ${pt(r2,a)}Z" ${st}/>`};
+  const ST={done:'fill="var(--accent)" stroke="var(--accent)"',coach:'fill="none" stroke="var(--accent)"',sug:'fill="color-mix(in srgb,var(--accent) 30%,var(--panel))" stroke="none"'};ST.dbl=ST.sug;
+  let h='',at=0;
+  segs.forEach(([d,k,x])=>{if(k<=0)return;const w=k/tot*360,a=at+gap/2,b=Math.max(a+.5,at+w-gap/2);
+    h+=arc(a,Math.min(b,359.5),ST[x]+' stroke-linejoin="round" stroke-width="2"');
+    const g=(a+b)/2,q=Math.sin(g*Math.PI/180),p=pt(R+22,g);if(w>9)h+=`<text style="text-anchor:${q>.3?'start':q<-.3?'end':'middle'}" x="${p[0]}" y="${+p[1]+5}">${x==='dbl'?'+':DAYS[d]+' '}${n1(k)}</text>`;at+=w});
+  for(let a=at+3;a<358&&tot-sum>=1;a+=5){const p=pt(R,a);h+=`<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="var(--s2)"/>`}
+  const big=past||done?Math.round(done):tgt;
+  h+=`<text x="${C}" y="${C-34}">${past||done?'corridos':'volume-alvo'}</text><text class="big" x="${C}" y="${C+22}">${big}</text><text x="${C}" y="${C+46}">${wk>0&&(past||done)?'de '+tgt+' km':'km'}</text>`;
+  $('ring').innerHTML=h;
+  $('ring').setAttribute('aria-label',`${n1(done)} km feitos, alvo de ${tgt} km`);
+  const add2=segs.filter(x=>x[2]==='sug'),dbl=segs.filter(x=>x[2]==='dbl'),ck=sumKm(cw),pp=plan(tgt,L,wk),t=[];
+  if(wk===0)t.push('A projeção parte desta semana.');
+  else if(past)t.push(done>=tgt*.95?'Alvo cumprido.':`Ficaram ${n1(tgt-done)} km abaixo do alvo.`);
+  else if(wk===NW)t.push('Semana da prova; os km não incluem a maratona.');
+  else if(tgt<1)t.push('Semana de descanso total.');
+  else if(cw.length||done){
+    if(cw.length)t.push(`A assessoria marcou ${n1(ck)} km em ${cw.length} ${cw.length>1?'treinos':'treino'}.`);
+    const gapKm=tgt-done-todo.reduce((n,w)=>n+w.km,0), left=Math.round(tgt-sum);
+    if(gapKm>=2){t.push(`Faltam ${Math.round(gapKm)} km para o alvo de ${tgt}`+(add2.length||dbl.length?`: ${[...add2.map(x=>`${x[1]} km ${x[0]>4?'no':'na'} ${FULL[x[0]]}`),...dbl.map(x=>`dobra de ${x[1]} km na ${FULL[x[0]]}`)].join(', ')}, bem leve${add2.length+dbl.length>1?'s':''}`:'')+(left>=2?`${add2.length||dbl.length?', e':':'} some ${left} km às rodagens da semana`:'')+'.');
+      if(add2.some(x=>x[0]===5&&x[1]>=.8*L))t.push('O de sábado é o longão.')}
+    else t.push(gapKm<-2?`Isso passa ${Math.round(-gapKm)} km do alvo de ${tgt}.`:`Isso cobre o alvo de ${tgt} km.`);
+    const cl=Math.max(0,...cw.map(w=>w.km));if(cl>L*1.1+.5)t.push(`O longão da assessoria (${n1(cl)} km) passa do teto seguro do modelo (${n1(L)} km).`);
+  }else t.push(`Longão de ${n1(L)} km no sábado. ${pp.days} dias de corrida`+(pp.dbl.length?`, com ${pp.dbl.length} ${pp.dbl.length>1?'dobras leves':'dobra leve'} de ${[...new Set(pp.dbl.map(x=>x[1]))].join(' e ')} km (${pp.dbl.map(x=>DAYS[x[0]]).join(', ')}).`:', sem dobras.')+' A assessoria ainda não publicou esta semana.');
+  const bk=BIKE[a0];if(bk&&!past)t.push(`Bike: ${bk.sessions}× ${bk.min}, leve.`);
+  $('wknote').textContent=t.join(' ');
+  $('prev').disabled=wk===0;$('next').disabled=wk===NW;
+}
+
+let pick={vol:null,shp:null};
+function vol(m){
+  const el=$('vol'),W=el.clientWidth||340,H=240,l=32,b=24,t=8;
+  const rows=WK.slice(I0-7,I0+1).map(w=>({d:w[0],act:w[1]})).concat(m.km.slice(1).map((k,j)=>{const i=j+1,c=sumKm(coachWk(i));return{d:add(T0,7*i),km:k,lg:m.lg[i],v:m.vf[i]<1,act:i<=CW?act(i):0,past:i<CW,co:c||0,last:i===NW}}));
+  const mx=Math.max(110,...rows.map(r=>Math.max(r.km||0,r.act,r.co||0))),bw=(W-l)/rows.length,y=v=>t+(H-t-b)*(1-v/mx);
+  el.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  let h='';for(let v=0;v<=mx;v+=mx>160?50:25)h+=`<line x1="${l}" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${l-5}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+  let lm='';
+  rows.forEach((r,i)=>{const x=l+i*bw;
+    const o=pick.vol==null||pick.vol===i?1:.45, bar=(v,p,f,q)=>v>0?`<rect x="${x+1+(bw-2)*p}" y="${y(v)}" width="${Math.max(2,(bw-2)*(1-2*p))}" height="${y(0)-y(v)}" rx="2" fill="${f}" opacity="${q}"/>`:'';
+    if(r.km)h+=r.act?`<rect x="${x+1.75}" y="${y(r.km)}" width="${Math.max(2,bw-3.5)}" height="${y(0)-y(r.km)}" rx="2" fill="color-mix(in srgb,var(--accent) 18%,var(--panel))" stroke="var(--accent)" stroke-width="1.5" opacity="${o}"/>`:bar(r.km,0,r.v?'color-mix(in srgb,var(--accent) 45%,var(--panel))':'var(--accent)',o);
+    h+=bar(r.act,r.km?.22:0,r.km?'var(--ink)':'var(--ink-3)',o);
+    if(r.co)h+=`<line x1="${x}" x2="${x+bw}" y1="${y(r.co)}" y2="${y(r.co)}" stroke="var(--panel)" stroke-width="5"/><line x1="${x}" x2="${x+bw}" y1="${y(r.co)}" y2="${y(r.co)}" stroke="var(--s1)" stroke-width="3"/>`;
+    if(r.lg)h+=`<line x1="${x+1}" x2="${x+bw-1}" y1="${y(r.lg)}" y2="${y(r.lg)}" stroke="var(--s2)" stroke-width="3"/>`;
+    const mo=r.d.slice(5,7);if(mo!==lm&&i<rows.length-1){h+=`<text x="${x}" y="${H-5}">${['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][mo-1]}</text>`;lm=mo}});
+  el.innerHTML=h;
+  const r=pick.vol==null?null:rows[pick.vol];
+  $('volread').textContent=!r?'Toque em uma semana para ver os números.':`Semana de ${dm(r.d)}: `+[r.km?`alvo ${r.km} km`:'',r.co?`assessoria ${n1(r.co)} km`:'',r.act?`feito ${n1(r.act)} km`:'',r.lg?`longão de ${n1(r.lg)} km`:'',r.v?'com férias':'',r.last?'sem contar a maratona':''].filter(Boolean).join(', ')+'.';
+  el.onclick=e=>{const q=el.getBoundingClientRect(),i=Math.floor((e.clientX-q.left-l)/bw);pick.vol=i>=0&&i<rows.length&&i!==pick.vol?i:null;vol(m)};
+}
+function shp(m){
+  const el=$('shp'),W=el.clientWidth||340,H=260,l=42,r=10,b=24,t=14,i0=12;
+  const NOW=I0+Math.min(CW,WINL),pts=[];for(let i=i0;i<=m.end;i++){const[k,p]=i===NOW?[K0,P0]:win(m.all,i);pts.push({i,d:i===NOW?THRU:add(m.all[i][0],6),k,p,s:pace(k,p,OFF)*D})}
+  const lo=9300,hi=13500,x=i=>l+(W-l-r)*(i-i0)/(m.end-i0),y=s=>t+(H-t-b)*(Math.min(hi,Math.max(lo,s))-lo)/(hi-lo);
+  el.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  let h='';for(let s=9600;s<=13200;s+=1200)h+=`<line x1="${l}" x2="${W-r}" y1="${y(s)}" y2="${y(s)}" stroke="var(--grid)"/><text x="${l-5}" y="${y(s)+4}" text-anchor="end">${ft(s)}</text>`;
+  const path=a=>a.map((p,j)=>(j?'L':'M')+x(p.i).toFixed(1)+','+y(p.s).toFixed(1)).join('');
+  h+=`<line x1="${l}" x2="${W-r}" y1="${y(S.goal)}" y2="${y(S.goal)}" stroke="var(--s2)" stroke-width="2"/>`;
+  h+=`<path d="${path(pts.filter(p=>p.i<=NOW))}" fill="none" stroke="var(--s1)" stroke-width="2.5" stroke-linejoin="round"/><path d="${path(pts.filter(p=>p.i>=NOW))}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="2 5" stroke-linecap="round"/>`;
+  const dot=(i,s,c)=>`<circle cx="${x(i)}" cy="${y(s)}" r="5" fill="${c}" stroke="var(--panel)" stroke-width="2"/>`;
+  const ci=26,n=pts.find(p=>p.i===NOW);
+  h+=dot(ci,10680,'var(--ink)')+`<text x="${x(ci)+8}" y="${y(10680)-8}">Chicago 2:58</text>`+dot(NOW,n.s,'var(--s1)')+`<text x="${x(NOW)}" y="${y(n.s)+40}" text-anchor="middle">hoje ${ft(n.s)}</text>`+dot(m.end,pts[pts.length-1].s,'var(--accent)');
+  [[i0,'jul/25'],...(W>500?[[39,'jan/26']]:[]),[65,'jul/26'],...(x(NOW)<W-90?[[NOW,dm(THRU)]]:[])].forEach(([i,s])=>h+=`<text x="${x(i)}" y="${H-5}" text-anchor="${i===i0?'start':'middle'}">${s}</text>`);
+  h+=`<text x="${W-r}" y="${H-5}" text-anchor="end">mai</text>`;
+  if(pick.shp!=null){h+=`<line x1="${x(pick.shp)}" x2="${x(pick.shp)}" y1="${t}" y2="${H-b}" stroke="var(--ink-3)"/>`}
+  el.innerHTML=h;
+  const q=pts.find(p=>p.i===pick.shp);
+  $('shpread').textContent=q?`${dm(q.d)}/${q.d.slice(2,4)}: ${ft(q.s)}, com ${n1(q.k)} km/sem a ${fp(q.p)}/km.`:'Toque no gráfico para ver uma data.';
+  el.onclick=e=>{const g=el.getBoundingClientRect(),i=Math.round(i0+(e.clientX-g.left-l)/(W-l-r)*(m.end-i0));pick.shp=i>=i0&&i<=m.end?i:null;shp(m)};
+}
+function draw(){
+  if(!ready)return;
+  const m=model(), T=m.race*D, peak=Math.round(Math.max(...m.km.slice(1))), mean=Math.round(m.K1), ok=T-S.goal<60;
+  $('goalo').textContent=ft(S.goal)+' · '+fp(m.gp)+'/km';$('tpo').textContent=fp(S.tp)+'/km';$('pko').textContent=S.pk+' km';
+  $('goal').value=S.goal;$('tp').value=S.tp;$('pk').value=S.pk;
+  const rg=(k,p)=>`faixa: ${ft(pace(k,p,BEST)*D)} a ${ft(pace(k,p,WORST)*D)}`;
+  $('t0').textContent=ft(m.now*D);$('p0').textContent=fp(m.now)+'/km';$('r0').textContent=rg(K0,P0);
+  $('t1').textContent=ft(T);$('p1').textContent=fp(m.race)+'/km';$('r1').textContent=rg(m.K1,m.P1);
+  $('t2').textContent=ft(S.goal);$('p2').textContent=fp(m.gp)+'/km';
+  const g=m.now-m.gp;$('r2').textContent=g>.5?`${Math.round(g)} s/km mais rápido que hoje`:'já dentro do shape de hoje';
+  const a=Math.round(m.needB),b=Math.round(m.need);
+  $('lead').textContent=b>200?`Nesse ritmo de treino, ${ft(S.goal)} pediria um volume fora da realidade de um amador. O volume do modelo leva a ${ft(T)}.`
+    :`${ft(S.goal)} pede de ${a} a ${b} km por semana no bloco final (15/03 a 09/05). ${ok?`O modelo chega lá, com média de ${mean} km e pico de ${peak} km.`:`O modelo faz média de ${mean} km, com pico de ${peak} km, e projeta ${ft(T)}.`}`;
+  for(const k of['6d','6','5d'])$('d'+k).setAttribute('aria-pressed',S.mode===k);
+  const bigE=Math.max(...m.km.map((k,i)=>i&&i<NW?Math.max(...split(k,m.lg[i],i).filter(x=>!x[2]&&(x[0]<2||x[0]===6)).map(x=>x[1]),0):0));
+  const nd=m.km.reduce((n,k,i)=>n+(i?plan(k,m.lg[i],i).dbl.length:0),0);
+  $('dnote').textContent={'6d':`Sexta livre. ${nd} ${nd===1?'dobra':'dobras'} no ciclo, só para completar o volume.`,'6':`Sexta livre e uma corrida por dia. As rodagens ficam mais longas: até ${bigE} km no pico.`,'5d':`Sexta e domingo livres. ${nd} ${nd===1?'dobra':'dobras'} no ciclo para cobrir o volume.`}[S.mode];
+  $('tpn').textContent=`Hoje: ${fp(P0)}.`;
+  $('volsub').textContent=`Você faz ${Math.round(K0)} km por semana (média de 8 semanas); o pico é de ${peak} km. Média de ${Math.round(m.cyc)} km no ciclo, antes do polimento. `;
+  // aderência das últimas 3 semanas completas do ciclo
+  let fa=0,al=0,nw=0;for(let i=Math.max(1,CW-3);i<CW&&i<=NW;i++){fa+=act(i);al+=m.km[i];nw++}
+  if(nw>=2&&fa<al*.85){const b=document.createElement('span');b.className='warnmsg';b.textContent=`Nas últimas ${nw} semanas você fez ${Math.round(fa/al*100)}% do alvo: volte aos poucos, sem compensar de uma vez.`;$('volsub').append(b)}
+  const dk=(pace(m.K1,S.tp,0)-pace(m.K1+10,S.tp,0))*D/60;
+  $('lev').innerHTML=[`<b>+10 km por semana</b> no bloco final: cerca de ${n1(dk)} min a menos na prova.`,`<b>10 s/km mais rápido</b> no ritmo médio dos treinos: cerca de ${n1(5.5*D/60)} min a menos.`,`Só com volume, no ritmo de treino de hoje (${fp(P0)}/km), os mesmos ${mean} km dariam ${ft(pace(m.K1,P0,OFF)*D)}.`].map(s=>`<li>${s}</li>`).join('');
+  $('bt').innerHTML=[['Rio 2024',75.5,310,10960],['Porto Alegre 2025',76.3,308,11609],['Chicago 2025',51.4,286,10680]].map(([n,k,p,r])=>`<tr><td>${n}</td><td>${Math.round(k)}</td><td>${ft(pace(k,p,OFF)*D)}</td><td>${ft(r)}</td></tr>`).join('');
+  const ev=[['3:00 a 3:30',56],['Você antes de Chicago (2:58)',CH,1],['2:30 a 3:00',77],['Este plano',Math.round(m.cyc),1],['Abaixo de 2:30',103]];
+  $('ev').innerHTML=ev.map(([n,k,me])=>`<div class="${me?'me':''}"><span>${n}</span><i style="width:${Math.min(100,k/120*100)}%;--c:var(${me?'--accent':'--ink-3'})"></i><b>${k} km</b></div>`).join('');
+  $('wt').innerHTML=m.km.map((k,i)=>{if(!i)return'';const c=sumKm(coachWk(i)),p=plan(k,m.lg[i],i);return`<tr class="${i===CW?'now':''}"><td>${dm(add(T0,7*i))}</td><td>${k}</td><td>${c?n1(c):'–'}</td><td>${i<=CW&&act(i)?n1(act(i)):'–'}</td><td>${i===NW?'prova':n1(m.lg[i])}</td><td>${p.days+(p.dbl.length?'+'+p.dbl.length+'d':'')}</td><td>${phase(i)}${m.vf[i]<1?' + férias':''}</td></tr>`}).join('');
+  const ok2=S.vac.filter(v=>!bad(v));
+  if(!ok2.length)$('vsum').textContent='Nenhum período na conta.';
+  else{const z=model([]),lost=Math.round(z.km.reduce((a,b)=>a+b)-m.km.reduce((a,b)=>a+b)),dt=Math.round((m.race-z.race)*D/60);
+    $('vsum').textContent=`Com esses períodos, a projeção é ${ft(T)}; sem eles, ${ft(z.race*D)}. `+(lost>0?`São ${lost} km a menos no ciclo.`:'O plano compensa os km nas outras semanas.');}
+  S.vac.forEach((v,i)=>{const e=$('ve'+i);if(!e)return;const b=bad(v);e.className=b?'err':'';
+    const n=b?0:Math.round((Date.parse(v.b)-Date.parse(v.a))/864e5)+1;e.textContent=b||`${n} ${n===1?'dia':'dias'}`;$('vo'+i).textContent=v.p+'%'});
+  save(m);
+  ring(m);vol(m);shp(m);
+}
+function vacs(){
+  $('vacs').innerHTML=S.vac.map((v,i)=>`<div class="vac"><label>Começo<input type="date" id="sh-va${i}" min="${FIRST}" max="${LAST}"></label><label>Fim<input type="date" id="sh-vb${i}" min="${FIRST}" max="${LAST}"></label><label class="pc"><span>Volume mantido <output id="sh-vo${i}"></output></span><input type="range" id="sh-vp${i}" min="0" max="100" step="10"></label><button type="button" id="sh-vx${i}">Remover</button><p id="sh-ve${i}"></p></div>`).join('');
+  S.vac.forEach((v,i)=>{
+    $('va'+i).value=v.a;$('vb'+i).value=v.b;$('vp'+i).value=v.p;
+    $('va'+i).onchange=e=>{v.a=e.target.value;if(isD(v.a)&&!v.b){v.b=add(v.a,6);$('vb'+i).value=v.b}draw()};
+    $('vb'+i).onchange=e=>{v.b=e.target.value;draw()};
+    $('vp'+i).oninput=e=>{v.p=+e.target.value;draw()};
+    $('vx'+i).onclick=()=>{S.vac.splice(i,1);vacs();draw();$('vadd').focus()};
+  });
+}
+$('goal').oninput=e=>{S.goal=+e.target.value;draw()};
+$('tp').oninput=e=>{S.tp=+e.target.value;draw()};
+$('pk').oninput=e=>{S.pk=+e.target.value;draw()};
+for(const k of['6d','6','5d'])$('d'+k).onclick=()=>{S.mode=k;draw()};
+$('vadd').onclick=()=>{S.vac.push({a:'',b:'',p:60});vacs();draw();$('va'+(S.vac.length-1)).focus()};
+$('prev').onclick=()=>{wk--;draw()};$('next').onclick=()=>{wk++;draw()};
+const load=o=>{if(!o||typeof o!=='object')return;
+  for(const[k,a,b]of[['goal',9600,11400],['tp',270,315],['pk',70,130]])if(o[k]>=a&&o[k]<=b)S[k]=+o[k];
+  if(['6d','6','5d'].includes(o.mode))S.mode=o.mode;else if(o.days===5)S.mode='5d';
+  if(Array.isArray(o.vac))S.vac=o.vac.slice(0,20).map(v=>({a:isD(v?.a)?v.a:'',b:isD(v?.b)?v.b:'',p:v?.p>=0&&v.p<=100?+v.p:60}))};
+// ---- ajustes: ficam no Redis do painel (/api/shape), junto com o volume-alvo que o relatório diário usa ----
+let saved='',st=0;
+function save(m){
+  if(S.vac.some(v=>bad(v)))return; // período incompleto: espera as duas datas
+  const weeks={};for(let i=1;i<=NW;i++)weeks[add(T0,7*i)]={km:m.km[i],long:m.lg[i]};
+  const body=JSON.stringify({settings:S,weeks});
+  if(body===saved)return;
+  clearTimeout(st);st=setTimeout(async()=>{
+    try{const r=await fetch('/api/shape',{method:'POST',headers:{'Content-Type':'application/json'},body});if(!r.ok)throw 0;saved=body;$('save').textContent='Ajustes salvos no painel.'}
+    catch(e){$('save').textContent='Não consegui salvar os ajustes no painel. Eles valem só até você recarregar a página.'}
+  },900);
+}
+const settings=fetch('/api/shape',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+let first=true;
+async function boot(){
+  const data=window.__panelData;if(!data)return;
+  const o=await settings;
+  if(first){load(o.settings);if(o.settings&&o.weeks)saved=JSON.stringify({settings:S,weeks:o.weeks})}
+  setData(data,window.__panelPlan);ready=true;
+  if(first){first=false;wk=Math.min(NW,Math.max(1,CW));vacs()}
+  draw();
+}
+addEventListener('panel-data',boot);boot();
+let lw=0;addEventListener('resize',()=>{const w=$('vol').clientWidth;if(w&&w!==lw){lw=w;draw()}});
+}
 </script>
 
 <script>
@@ -901,8 +1188,8 @@ const cur = () => document.documentElement.getAttribute("data-theme") === "dark"
 const paint = () => { btn.textContent = cur() === "dark" ? "☀ Clean" : "☾ Escuro"; btn.title = cur() === "dark" ? "Mudar para o modo clean" : "Mudar para o modo escuro"; };
 btn.addEventListener("click", () => { const t = cur() === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", t); try { localStorage.setItem("painel-theme", t); } catch (e) {} paint(); });
 paint();
-// Seções recolhíveis: as 4 primeiras ficam abertas, o resto começa minimizado
-const secs = [...document.querySelectorAll("main > section")].slice(4);
+// Seções recolhíveis: as 5 primeiras ficam abertas, o resto começa minimizado
+const secs = [...document.querySelectorAll("main > section")].slice(5);
 const redraw = () => window.dispatchEvent(new Event("resize"));
 const setOpen = (sec, open) => { sec.classList.toggle("collapsed", !open); sec.querySelector(":scope > h2").setAttribute("aria-expanded", String(open)); if (open) redraw(); };
 secs.forEach(sec => {

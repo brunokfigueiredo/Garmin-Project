@@ -14,10 +14,19 @@ Vercel Cron (00:07 UTC = 21:07 em São Paulo)
        4. grava no Upstash Redis: lote_completo, data.json, relatório, log do dia, bruto (30 d)
        5. grava os tokens renovados (o refresh token muda a cada renovação)
 Portal:  /            → public/index.html (o mesmo painel), lê /api/data
+         /api/plan     → treinos da assessoria e referências (aba Plano)
+         /api/shape    → ajustes da seção Shape (GET lê, POST grava; só aceita o próprio portal)
 Claude:  /api/report  → relatório do dia, lido pela rotina do Claude pelo conector da Vercel
 ```
 
 O projeto inteiro fica atrás da **Vercel Authentication (All Deployments)**: só quem entra com a sua conta Vercel abre o portal e as APIs. No Pro, isso não tem custo extra.
+
+## Shape: volume-alvo e pace projetado
+
+- O cálculo roda no navegador (`public/index.html`, seção `#shape`): fórmula de Tanda (2011) com o ajuste das maratonas do Bruno, sobre as corridas de `/api/data`.
+- Os ajustes (meta, ritmo, teto, dias/dobras, férias) e o volume-alvo por semana ficam na chave `painel:shape` do Redis. O relatório diário usa esse volume-alvo.
+- **A projeção é sempre a do modelo.** Os treinos da assessoria entram ao lado (`coach_km`, `coach_long_km`, `coach_sessions` em `/api/plan`) e nunca substituem `km`.
+- O ponto de partida é fixo: semana de 21/12/2026, 51 km (`T0` e `BASE`). Para outra prova, mude `T0`, `BASE`, `NW`, `WINL` e os tetos de longão.
 
 ## Instalação (uma vez) — tudo pelo navegador + 3 comandos no Terminal
 

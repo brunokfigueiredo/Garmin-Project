@@ -53,5 +53,6 @@ K_TOKENS = "garmin:tokens"         # tokens DI (texto puro; rotacionam a cada ex
 K_LOCK = "pipeline:lock"
 K_PLAN = "painel:plan"               # aba Plano (assessoria × realizado + projeção)
 K_PLANNED = "plano:assessoria"        # treinos da assessoria já vistos (data → treino)
+K_SHAPE = "painel:shape"             # seção Shape: ajustes do Bruno + volume-alvo por semana (projeção do modelo)
 raw_key = lambda d: f"raw:{d}"     # bruto do dia (expira em 30 dias)
 log_key = lambda d: f"log:{d}"     # log do dia (expira em 400 dias)

@@ -69,7 +69,8 @@ def run(to: str | None = None, dry: bool = False):
         try:
             import plan
             U = json.load(open(f"{out}/lote_completo.json"))["upserts"]
-            plan_obj, plan_summary, planned = plan.build(raw, U, to, store.get_json(store.K_PLANNED) or {})
+            plan_obj, plan_summary, planned = plan.build(raw, U, to, store.get_json(store.K_PLANNED) or {},
+                                                         (store.get_json(store.K_SHAPE) or {}).get("weeks"))
             try: plan_obj["reference"]["lv2_pace_now"] = rep["cpet"]["current"]["lv2_band"]["pace_s_per_km"]
             except Exception: pass
             rep["plan"] = plan_summary

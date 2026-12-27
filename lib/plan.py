@@ -112,6 +112,7 @@ def coach_workouts(raw):
             if not isinstance(w, dict) or w.get("__empty"): continue
             steps = expand_steps([s for seg in w.get("workoutSegments") or [] for s in seg.get("workoutSteps") or []])
             text, targets = parse_description(w.get("description"))
+            if not w: continue  # fora da janela de detalhe (hoje−7 a hoje+21): mantém o que já estava guardado
             km = round((w.get("estimatedDistanceInMeters") or 0) / 1000, 1)
             out[it["date"]] = {"date": it["date"], "workout_id": it["workoutId"], "schedule_id": it.get("id"), "name": w.get("workoutName") or it.get("title"),
                                "km": km, "min": round((w.get("estimatedDurationInSecs") or 0) / 60), "text": text or (w.get("workoutName") or ""),
@@ -173,7 +174,9 @@ def is_bike(a):
 
 
 # ---------- montagem ----------
-def build(raw, U, to, stored_planned):
+def build(raw, U, to, stored_planned, model_weeks=None):
+    """`model_weeks` = volume-alvo da seção Shape ({segunda: {km, long}}). A projeção é sempre a do modelo;
+    os treinos da assessoria entram ao lado (coach_km), nunca no lugar dela."""
     macro = json.load(open(MACRO))
     T = date.fromisoformat(to)
     # treinos da assessoria: guardados de dias anteriores + os lidos hoje (hoje vence)
@@ -181,7 +184,8 @@ def build(raw, U, to, stored_planned):
     fresh = coach_workouts(raw)
     first_day = macro["weeks"][0]["start"]
     horizon_from = (T - timedelta(7)).isoformat()
-    for d in [d for d, w in planned.items() if d >= horizon_from and d not in fresh]:
+    scheduled = {it.get("date") for k, v in raw.items() if k.startswith("raw|calendar|") and isinstance(v, dict) for it in v.get("calendarItems") or [] if it.get("workoutId")}
+    for d in [d for d in planned if d >= horizon_from and d not in fresh and d not in scheduled]:
         planned.pop(d)  # removido do calendário pela assessoria
     planned.update({d: w for d, w in fresh.items() if d >= first_day})
 
@@ -210,13 +214,15 @@ def build(raw, U, to, stored_planned):
             continue
         km = (a["distance_m"] or 0) / 1000; x["km"] = round(x["km"] + km, 1); x["runs"] += 1; x["long_km"] = round(max(x["long_km"], km), 1)
 
-    # semanas do plano: assessoria quando houver treino publicado
+    # semanas do plano: a carga é a projeção do modelo; a assessoria só acrescenta coach_km/coach_long_km/coach_sessions
     for w in macro["weeks"]:
-        ws = [p for p in workouts if w["start"] <= p["date"] <= w["end"]]
-        w["source"] = "assessoria" if ws else "projeção"
+        ws = [p for p in workouts if p["km"] and w["start"] <= p["date"] <= w["end"]]
+        mw = (model_weeks or {}).get(w["start"])
+        w["source"] = "modelo" if mw else "plano macro"
+        if mw:
+            w["km"], w["long_km"] = mw["km"], mw["long"] or w["long_km"]
         if ws:
-            w["km_projection"] = w["km"]
-            w["km"] = round(sum(p["km"] for p in ws)); w["long_km"] = max(p["km"] for p in ws); w["coach_sessions"] = len(ws)
+            w["coach_km"] = round(sum(p["km"] for p in ws), 1); w["coach_long_km"] = max(p["km"] for p in ws); w["coach_sessions"] = len(ws)
 
     # VDOT de hoje pela previsão de meia do Garmin
     perf = sorted([p for p in U.get("daily_performance", []) if p.get("race_pred_21k_s")], key=lambda p: p["date"])
@@ -238,7 +244,7 @@ def build(raw, U, to, stored_planned):
     wk = next((w for w in macro["weeks"] if w["start"] <= to <= w["end"]), None)
     if wk:
         aw = weeks_act.get(wk["start"], {})
-        summary["week"] = {"n": wk["n"], "planned_km": wk["km"], "source": wk["source"], "done_km": aw.get("km", 0)}
+        summary["week"] = {"n": wk["n"], "planned_km": wk["km"], "source": wk["source"], "coach_km": wk.get("coach_km"), "done_km": aw.get("km", 0)}
         if wk.get("bike"):
             summary["week"]["bike"] = {"planned": wk["bike"], "done_n": aw.get("bike_n", 0), "done_min": aw.get("bike_min", 0)}
     stored = {d: planned[d] for d in planned}
